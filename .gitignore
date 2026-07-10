@@ -1,6 +1,6 @@
 # MkDocs build output
 site/
-
+.devin
 # MkDocs Material social-card plugin cache
 .cache/
 
