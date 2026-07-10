@@ -11,12 +11,12 @@ Latest verified updates on the humanitarian, political, and security situation i
 
 ### Forced Conscription Crisis
 - **July 8, 2026**: Tigray stakeholders call for immediate end to forced military conscription at forum in Addis Ababa, warning it could trigger renewed conflict
-- **July 4, 2026**: Ethiopian Human Rights Commission reports most conscripts are under 18, raising serious child soldier concerns
+- **July 4, 2026**: Federal Human Rights Commission reports most conscripts are under 18, raising serious child soldier concerns
 - **June 24, 2026**: Implementation of mandatory conscription law begins despite constitutional violations
 
 ### Political Tensions
-- **July 7, 2026**: PM Abiy Ahmed alleges TPLF-Eritrea-Sudan alliance, claims Tigrayan youth forcibly sent to fight in Sudan's civil war
-- **July 7, 2026**: TPLF dismisses PM's alliance claims, states "we rely on ourselves"
+- **July 7, 2026**: Federal PM alleges TPLF-Eritrea-Sudan alliance, claims Tigrayan youth forcibly sent to fight in Sudan's civil war
+- **July 7, 2026**: TPLF dismisses federal PM's alliance claims, states "we rely on ourselves"
 - **July 8, 2026**: Orthodox church calls for mass protests following assassination attempt on archbishops in Aksum
 
 ### Humanitarian Situation
@@ -46,7 +46,7 @@ Latest verified updates on the humanitarian, political, and security situation i
 
 ## Sources
 - Addis Standard (July 2026 reporting)
-- Ethiopian Human Rights Commission (EHRC)
+- Federal Human Rights Commission (EHRC)
 - UN Office for the Coordination of Humanitarian Affairs (OCHA)
 - Rift Valley Institute (RVI) - March 2026 Tigray report
 - allAfrica.com

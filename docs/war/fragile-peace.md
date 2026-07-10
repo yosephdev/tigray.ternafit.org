@@ -317,7 +317,7 @@ The signing of the Cessation of Hostilities Agreement (CoHA) in Pretoria, South 
 ### Escalating Political Tensions
 
 #### PM Abiy's July 7, 2026 Parliamentary Address
-- **Alliance Allegations**: PM Abiy Ahmed alleged TPLF-Eritrea-Sudan alliance against Ethiopia
+- **Alliance Allegations**: Federal PM alleged TPLF-Eritrea-Sudan alliance against the federal government
 - **"Axe Politics" Metaphor**: Described TPLF as axe blade, Eritrea as handle, directed by unnamed external actors
 - **Forced Recruitment Claims**: Alleged Tigrayan youth forcibly conscripted and sent to fight in Sudan's civil war
 - **Defense of Pretoria Agreement**: Described agreement as "great peace initiative" with tangible results
@@ -330,12 +330,12 @@ The signing of the Cessation of Hostilities Agreement (CoHA) in Pretoria, South 
 
 #### Eritrean Response
 - **Rejection of Claims**: Eritrea's Minister of Information dismissed PM's remarks as "rambling"
-- **Accusations**: Accused Ethiopia's Prosperity Party of "reckless" behavior
+- **Accusations**: Accused the ruling Prosperity Party of "reckless" behavior
 
 ### Forced Conscription Crisis
 
 #### Human Rights Commission Warning
-- **Child Soldier Concerns**: Ethiopian Human Rights Commission (EHRC) reported most conscripts under 18
+- **Child Soldier Concerns**: Federal Human Rights Commission (EHRC) reported most conscripts under 18
 - **Constitutional Violations**: Conscription law violates Articles 51 and 52 of Federal Constitution
 - **Implementation**: Forced conscription implementation began June 24, 2026
 - **Regional Council Status**: Law enacted by council elected in 2020 without NEBE recognition, dissolved post-Pretoria
