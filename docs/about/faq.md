@@ -1,10 +1,14 @@
-# Frequently Asked Questions (FAQ) ❓
+﻿---
+title: "Frequently Asked Questions"
+description: "Answers to common questions about the Tigray Knowledge Base, its content, and how to use it."
+---
+# Frequently Asked Questions (FAQ) â“
 
 Get answers to common questions about the Tigray Knowledge Base, its content, and how to use it effectively.
 
 ---
 
-## 📚 About the Knowledge Base
+## ðŸ“š About the Knowledge Base
 
 ??? question "How is this different from Wikipedia?"
 
@@ -38,7 +42,7 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     Ternafit NGO. "Article Title." Tigray Knowledge Base. Accessed Date. URL.
     ```
     
-    [Full Citation Guide →](resources/citations.md)
+    [Full Citation Guide â†’](resources/citations.md)
 
 ??? question "How is information verified?"
 
@@ -51,7 +55,7 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     5. **Update Protocol**: Regular reviews and updates as new data emerges
     6. **Transparency**: Methodology documented for all data collection
     
-    [View Our Methodology →](resources/methodology.md)
+    [View Our Methodology â†’](resources/methodology.md)
 
 ??? question "Who funds this project?"
 
@@ -63,31 +67,31 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     
     We maintain complete independence from any government or political organization.
     
-    [View Financial Transparency →](support.md#our-financial-transparency)
+    [View Financial Transparency â†’](support.md#our-financial-transparency)
 
 ??? question "Is this website free to use?"
 
     **Yes, completely free!** We believe knowledge should be accessible to everyone. There are no:
     
-    - ❌ Subscription fees
-    - ❌ Paywalls
-    - ❌ Login requirements (except for contributors)
-    - ❌ Download limits
-    - ❌ Regional restrictions
+    - âŒ Subscription fees
+    - âŒ Paywalls
+    - âŒ Login requirements (except for contributors)
+    - âŒ Download limits
+    - âŒ Regional restrictions
     
     We're supported entirely by donations from users like you.
     
-    [Support Our Mission →](support.md)
+    [Support Our Mission â†’](support.md)
 
 ---
 
-## 🔍 Using the Knowledge Base
+## ðŸ” Using the Knowledge Base
 
 ??? question "How do I search for specific information?"
 
     **Multiple search options**:
     
-    1. **Built-in Search**: Use the search bar in the top navigation (🔍)
+    1. **Built-in Search**: Use the search bar in the top navigation (ðŸ”)
     2. **Tag Browsing**: Browse content by tags on the [Tags page](tags.md)
     3. **Site Map**: Navigate the complete structure on the [Site Map](sitemap.md)
     4. **Category Pages**: Use main navigation menu for broad topics
@@ -108,16 +112,16 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     
     **Formats**: CSV, JSON, PDF, PNG, SVG, GeoJSON
     
-    [Visit Downloads Center →](08-downloads.md)
+    [Visit Downloads Center â†’](08-downloads.md)
 
 ??? question "Is there a mobile app?"
 
     Currently, we don't have a dedicated mobile app, but our website is:
     
-    - ✅ **Fully Responsive**: Optimized for all screen sizes
-    - ✅ **Touch-Friendly**: All interactive elements work on mobile
-    - ✅ **Fast Loading**: Optimized for mobile data connections
-    - ✅ **Offline Capable**: Progressive Web App (PWA) features
+    - âœ… **Fully Responsive**: Optimized for all screen sizes
+    - âœ… **Touch-Friendly**: All interactive elements work on mobile
+    - âœ… **Fast Loading**: Optimized for mobile data connections
+    - âœ… **Offline Capable**: Progressive Web App (PWA) features
     
     You can add the website to your home screen for an app-like experience.
 
@@ -128,7 +132,7 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     - **Currently Available**: English, Tigrinya (partial)
     - **Needed**: Amharic, Arabic, French, Spanish
     
-    [Contribute Translations →](contribute.md#translation)
+    [Contribute Translations â†’](contribute.md#translation)
 
 ??? question "How often is content updated?"
 
@@ -141,11 +145,11 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     
     Last major update: January 13, 2026
     
-    [Subscribe to Updates →](/#newsletter-signup)
+    [Subscribe to Updates â†’](/#newsletter-signup)
 
 ---
 
-## 🤝 Contributing
+## ðŸ¤ Contributing
 
 ??? question "How can I contribute content?"
 
@@ -157,7 +161,7 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     4. **Translation**: Help translate existing content
     5. **Data Verification**: Review and verify statistics
     
-    [Full Contribution Guide →](contribute.md)
+    [Full Contribution Guide â†’](contribute.md)
 
 ??? question "Do I need technical skills to contribute?"
 
@@ -184,27 +188,27 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
 
     **High Priority Needs**:
     
-    - 🔴 Tigrinya translations
-    - 🔴 War documentation (verified testimonies)
-    - 🔴 Economic recovery data (post-war)
-    - 🟡 Historical photographs and archives
-    - 🟡 Cultural heritage documentation
+    - ðŸ”´ Tigrinya translations
+    - ðŸ”´ War documentation (verified testimonies)
+    - ðŸ”´ Economic recovery data (post-war)
+    - ðŸŸ¡ Historical photographs and archives
+    - ðŸŸ¡ Cultural heritage documentation
     
-    [View Content Priorities →](contribute.md#priority-areas)
+    [View Content Priorities â†’](contribute.md#priority-areas)
 
 ---
 
-## 💰 Donations & Support
+## ðŸ’° Donations & Support
 
 ??? question "Is my donation tax-deductible?"
 
     **It depends on your location**:
     
-    - **🇺🇸 USA**: Yes, tax-deductible (501(c)(3) status)
-    - **🇸🇪 Sweden**: Yes, tax-deductible (Swedish NGO registration)
-    - **🇬🇧 UK**: Yes, through Gift Aid program
-    - **🇪🇺 EU**: Varies by country (contact us)
-    - **🌍 Other**: Check with your local tax authority
+    - **ðŸ‡ºðŸ‡¸ USA**: Yes, tax-deductible (501(c)(3) status)
+    - **ðŸ‡¸ðŸ‡ª Sweden**: Yes, tax-deductible (Swedish NGO registration)
+    - **ðŸ‡¬ðŸ‡§ UK**: Yes, through Gift Aid program
+    - **ðŸ‡ªðŸ‡º EU**: Varies by country (contact us)
+    - **ðŸŒ Other**: Check with your local tax authority
     
     Tax receipts provided automatically for donations over $25.
 
@@ -218,15 +222,15 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     - 10% Community Outreach
     - 5% Administrative Costs
     
-    [View Detailed Financial Report →](support.md#our-financial-transparency)
+    [View Detailed Financial Report â†’](support.md#our-financial-transparency)
 
 ??? question "Can I donate anonymously?"
 
     **Yes!** You can choose to:
     
-    - ✅ Donate without public recognition
-    - ✅ Hide your name from donor lists
-    - ✅ Receive tax receipts without public disclosure
+    - âœ… Donate without public recognition
+    - âœ… Hide your name from donor lists
+    - âœ… Receive tax receipts without public disclosure
     
     Just check the "Anonymous Donation" box during checkout.
 
@@ -234,15 +238,15 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
 
     **Yes!** We accept:
     
-    - ₿ Bitcoin (BTC)
-    - Ξ Ethereum (ETH)
+    - â‚¿ Bitcoin (BTC)
+    - Îž Ethereum (ETH)
     - Other major cryptocurrencies
     
-    [Crypto Donation Instructions →](support.md#secure-donations)
+    [Crypto Donation Instructions â†’](support.md#secure-donations)
 
 ---
 
-## 🛡️ Privacy & Security
+## ðŸ›¡ï¸ Privacy & Security
 
 ??? question "Do you collect personal data?"
 
@@ -254,21 +258,21 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     - Donation information (for tax receipts)
     
     **We Don't Collect**:
-    - ❌ Personal browsing history
-    - ❌ Location data
-    - ❌ Device identifiers
-    - ❌ Marketing data
+    - âŒ Personal browsing history
+    - âŒ Location data
+    - âŒ Device identifiers
+    - âŒ Marketing data
     
-    [Full Privacy Policy →](privacy-policy.md)
+    [Full Privacy Policy â†’](privacy-policy.md)
 
 ??? question "Is my donation information secure?"
 
     **Yes, absolutely secure**:
     
-    - 🔒 SSL/TLS encryption for all transactions
-    - 💳 PCI DSS compliant payment processing
-    - 🛡️ No storage of card details on our servers
-    - ✅ SOC 2 Type II certified partners
+    - ðŸ”’ SSL/TLS encryption for all transactions
+    - ðŸ’³ PCI DSS compliant payment processing
+    - ðŸ›¡ï¸ No storage of card details on our servers
+    - âœ… SOC 2 Type II certified partners
     
     We use industry-standard security practices.
 
@@ -280,11 +284,11 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     - Remove yourself from mailing lists
     - GDPR/CCPA compliant data handling
     
-    [Data Deletion Request →](mailto:privacy@ternafit.org)
+    [Data Deletion Request â†’](mailto:privacy@ternafit.org)
 
 ---
 
-## 🌍 Regional & Language
+## ðŸŒ Regional & Language
 
 ??? question "Why is some content only in English?"
 
@@ -294,7 +298,7 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     - **In Progress**: Tigrinya (35% complete)
     - **Planned**: Amharic, Arabic, French
     
-    [Help Us Translate →](contribute.md#translation)
+    [Help Us Translate â†’](contribute.md#translation)
 
 ??? question "Can I access this from Ethiopia?"
 
@@ -304,29 +308,29 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     2. Use a VPN if necessary
     3. Download offline content from [Downloads page](08-downloads.md)
     
-    [Report Access Issues →](contact.md)
+    [Report Access Issues â†’](contact.md)
 
 ??? question "Do you have content in Tigrinya?"
 
     **Partially available**:
     
-    - ✅ Main homepage
-    - ✅ About page
-    - ✅ Key historical articles
-    - 🚧 War documentation (in progress)
-    - 🚧 Cultural sections (in progress)
+    - âœ… Main homepage
+    - âœ… About page
+    - âœ… Key historical articles
+    - ðŸš§ War documentation (in progress)
+    - ðŸš§ Cultural sections (in progress)
     
-    [View Tigrinya Content →](ti/)
+    [View Tigrinya Content â†’](ti/)
 
 ---
 
-## 📞 Still Have Questions?
+## ðŸ“ž Still Have Questions?
 
 **Can't find what you're looking for?**
 
 <div class="grid cards" markdown>
 
-- **📧 Email Us**
+- **ðŸ“§ Email Us**
   
     ---
     
@@ -334,15 +338,15 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     
     Response time: Within 48 hours
 
-- **💬 GitHub Discussions**
+- **ðŸ’¬ GitHub Discussions**
   
     ---
     
     Ask the community
     
-    [Join Discussion →](https://github.com/yosephdev/tigray.ternafit.org/discussions)
+    [Join Discussion â†’](https://github.com/yosephdev/tigray.ternafit.org/discussions)
 
-- **🐦 Social Media**
+- **ðŸ¦ Social Media**
   
     ---
     
@@ -350,7 +354,7 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
     
     [Twitter](https://x.com/infoternafit) | [Facebook](https://facebook.com/ternafit)
 
-- **📞 Phone**
+- **ðŸ“ž Phone**
   
     ---
     
@@ -363,3 +367,4 @@ Get answers to common questions about the Tigray Knowledge Base, its content, an
 ---
 
 **Related Pages**: [About](about.md) | [Contribute](contribute.md) | [Support](support.md) | [Contact](contact.md) | [Site Map](sitemap.md)
+

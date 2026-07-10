@@ -48,65 +48,98 @@ theme:
     code: JetBrains Mono
 
 nav:
-  - Home: 
-    - index.md
-    - About Ternafit: about.md
-    - Contribute: contribute.md
-    - Support Us: support.md
-    - FAQ: faq.md
-  
-  # MAIN SECTIONS (Original + Gemini Strategic Framework)
-  - Geography: 
-    - Overview: 01-geography.md
-    - Interactive Maps: geography/maps.md
-    - Geography & Topography: land/geography-topography.md
-  - Demographics: 
-    - Overview: 02-demographics.md
-    - Population Data: demographics/population.md
-  - Economy: 03-economy.md
-  - Education & Health: 04-edu-health.md
-  - History & Culture: 
-    - Overview: 05-history-culture.md
-    - Ancient Tigray: history/ancient-tigray.md
-    - Historical Figures:
-      - King Ezana of Axum: figures/king-ezana.md
-      - Emperor Yohannes IV: figures/yohannes-iv.md
-      - Ras Alula Aba Nega: figures/alula-aba-nega.md
-      - Abreha and Atsbeha: figures/abreha-atsbeha.md
-      - Queen of Sheba (Makeda): figures/queen-of-sheba.md
-      - Queen Gudit: figures/queen-gudit.md
-      - Dr. Tedros Adhanom Ghebreyesus: figures/tedros-adhanom.md
-      - Meles Zenawi: figures/meles-zenawi.md
-      - Seyum Mesfin: figures/seyum-mesfin.md
-      - Gebrehiwot Baykedagn: figures/gebrehiwot-baykedagn.md
-      - Dejazmach Sabagadis: figures/dejazmach-sabagadis.md
-      - Ras Seyum Mengesha: figures/ras-seyum-mengesha.md
-      - Ras Woldemichael Gugsa: figures/ras-woldemichael-gugsa.md
-    - Culture & People: culture/tigrayan-people.md
-  - War Memorial: 
-    - Overview: 06-war-memorial.md
-    - The Tigray War (2020-2022):
-      - The Path to War: war/path-to-war.md
+  - Home: index.md
+
+  - The Land:
+      - land/index.md
+      - Geography & Topography: land/geography-topography.md
+      - Climate & Environment: land/climate-environment.md
+      - Administrative Divisions: land/administrative-divisions.md
+      - Interactive Maps: land/interactive-maps.md
+
+  - People & Society:
+      - society/index.md
+      - Demographics: society/demographics.md
+      - Economy: society/economy.md
+      - Education: society/education.md
+      - Health: society/health.md
+
+  - History:
+      - history/index.md
+      - Ancient Tigray (pre-100 CE): history/ancient-tigray.md
+      - The Aksumite Empire (100–940 CE): history/aksumite-empire.md
+      - Medieval Period (940–1800): history/medieval-period.md
+      - Modern Era (1800–1991): history/modern-era.md
+      - Post-1991 Ethiopia: history/post-1991.md
+      - Historical Figures:
+          - King Ezana of Axum: figures/king-ezana.md
+          - Emperor Yohannes IV: figures/yohannes-iv.md
+          - Ras Alula Aba Nega: figures/alula-aba-nega.md
+          - Abreha and Atsbeha: figures/abreha-atsbeha.md
+          - Queen of Sheba (Makeda): figures/queen-of-sheba.md
+          - Queen Gudit: figures/queen-gudit.md
+          - Dr. Tedros Adhanom Ghebreyesus: figures/tedros-adhanom.md
+          - Meles Zenawi: figures/meles-zenawi.md
+          - Seyum Mesfin: figures/seyum-mesfin.md
+          - Gebrehiwot Baykedagn: figures/gebrehiwot-baykedagn.md
+          - Dejazmach Sabagadis: figures/dejazmach-sabagadis.md
+          - Ras Seyum Mengesha: figures/ras-seyum-mengesha.md
+          - Ras Woldemichael Gugsa: figures/ras-woldemichael-gugsa.md
+
+  - The Tigray War:
+      - war/index.md
+      - Path to War: war/path-to-war.md
       - Conflict Overview: war/conflict-overview.md
+      - Timeline (2020–2022): war/timeline.md
       - Human Rights Atrocities: war/human-rights-atrocities.md
       - Humanitarian Crisis: war/humanitarian-crisis.md
       - Economic Devastation: war/economic-devastation.md
-      - The Fragile Peace: war/fragile-peace.md
-      - War Timeline: war/timeline.md
+      - Major Battles & Operations: war/major-battles.md
+      - Fragile Peace: war/fragile-peace.md
+      - Post-Conflict Politics: war/post-conflict-politics.md
       - Memorial: war/memorial.md
-  - Current Affairs:
-    - Overview: 07-current-affairs.md
-    - Latest News: current/news.md
-    - Situation Report: current/situation-report.md
-  - Downloads:
-    - Standard: 08-downloads.md
-    - Enhanced: 08-downloads-enhanced.md
 
-  # RESOURCES
+  - Culture & Diaspora:
+      - culture/index.md
+      - Tigrayan People: culture/tigrayan-people.md
+      - Language & Literature: culture/language-literature.md
+      - Faith & Religion: culture/faith-religion.md
+      - Architecture & Heritage: culture/architecture-heritage.md
+      - Music & Arts: culture/music-arts.md
+      - Cuisine: culture/cuisine.md
+      - Festivals & Calendar: culture/festivals.md
+      - Global Diaspora: culture/diaspora.md
+
+  - Current Affairs:
+      - current-affairs/index.md
+      - Situation Reports: current-affairs/situation-reports.md
+      - TPLF Property Brief:
+          - current-affairs/tplf-property-brief/index.md
+          - Infographic Summary: current-affairs/tplf-property-brief/infographic/index.md
+      - Post-War Recovery: current-affairs/post-war-recovery.md
+      - International Response: current-affairs/international-response.md
+      - Gold Smuggling Investigation: current-affairs/gold-smuggling/index.md
+
   - Resources:
-    - Digital Library: resources/digital-library.md
-    - Bibliography: resources/bibliography.md
-    - Tags: tags.md
+      - resources/index.md
+      - Digital Library: resources/digital-library.md
+      - Datasets & Data: resources/datasets.md
+      - Maps & GIS: resources/maps-gis.md
+      - Academic Sources: resources/academic-sources.md
+      - News Archive: resources/news-archive.md
+      - Downloads: resources/downloads.md
+      - Bibliography: resources/bibliography.md
+      - Tags: tags.md
+
+  - About:
+      - about/index.md
+      - Ternafit NGO: about/ternafit.md
+      - Mission & Methodology: about/mission.md
+      - Contributors: about/contributors.md
+      - FAQ: about/faq.md
+      - Contact: about/contact.md
+
+  - Support Us: support.md
 
   # SITE INFO — kept in footer links; removed from top nav to reduce clutter
   # Uncomment to restore as nav tabs:
@@ -234,4 +267,5 @@ extra_javascript:
 extra_css:
   - assets/css/custom.css
   - assets/css/enhanced.css
+  - assets/css/tigray-kb.css
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css

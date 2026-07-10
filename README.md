@@ -22,6 +22,7 @@
 The **Tigray Knowledge Base** is an authoritative, multimedia-rich platform documenting every facet of Tigray, Ethiopia. Built and maintained by Ternafit NGO, this resource serves as the definitive digital repository for researchers, journalists, policymakers, students, and anyone seeking verified information about this historic region.
 
 ### 🎯 Mission Statement
+>
 > To preserve, document, and disseminate the rich cultural heritage, complex history, and contemporary realities of Tigray through an accessible, evidence-based, and ethically-maintained knowledge platform.
 
 ## ✨ Key Features
@@ -40,6 +41,7 @@ The **Tigray Knowledge Base** is an authoritative, multimedia-rich platform docu
 ## 🚀 Quick Start
 
 ### Prerequisites
+
 - Python 3.8+
 - Git
 - Modern web browser
@@ -86,20 +88,21 @@ mkdocs build  # Outputs to `site/` directory
 
 ```
 tigray.ternafit.org/
-├── docs/                    # Main content directory
-│   ├── index.md            # Landing page
-│   ├── geography/          # Geographic data & maps
-│   ├── history-culture/    # Historical documentation
-│   ├── demographics/       # Population statistics
-│   ├── economy/            # Economic analysis
-│   ├── education-health/   # Social infrastructure
-│   ├── war-memorial/       # Conflict documentation
-│   └── assets/             # Media & data files
-│       ├── data/           # CSV, JSON, GeoJSON datasets
-│       ├── images/         # Photos, diagrams, maps
-│       ├── css/            # Custom styles
-│       └── js/             # Interactive scripts
-├── mkdocs.yml              # Configuration
+├── docs/                    # Main content directory (MkDocs)
+│   ├── index.md            # MkDocs home (overwritten by the redesign landing page)
+│   ├── land/               # The Land: geography, climate, admin divisions, maps
+│   ├── society/            # People & Society: demographics, economy, education, health
+│   ├── history/            # History: ancient, Aksumite, medieval, modern, post-1991
+│   ├── war/                # The Tigray War (2020–2022) documentation
+│   ├── culture/            # Culture & Diaspora
+│   ├── current-affairs/    # Current Affairs: situation reports, TPLF brief, investigations
+│   ├── resources/          # Resources: library, datasets, maps, downloads
+│   ├── about/              # About Ternafit, mission, contributors, FAQ, contact
+│   ├── support.md          # Support Us / donate
+│   └── assets/             # Media & data files (css, js, images, data, maps)
+├── redesign/               # Custom landing page (HTML/CSS/JS) promoted to site root by a hook
+├── hooks/                  # MkDocs build hooks
+├── mkdocs.yml              # Configuration & unified navigation taxonomy
 ├── requirements.txt        # Python dependencies
 └── README.md               # This file
 ```
@@ -161,6 +164,7 @@ Not able to donate financially? You can still help:
 ### Funding Transparency
 
 All funds received through these platforms are used exclusively for:
+
 1. Hosting and infrastructure costs ($50-100/month)
 2. Domain registration and SSL certificates ($30/year)
 3. Data acquisition and research materials
@@ -180,9 +184,11 @@ All funds received through these platforms are used exclusively for:
 ## 📄 Licensing
 
 ### Code
+
 - **Repository Code**: MIT License - Open source with attribution
 
 ### Content
+
 - **Text & Articles**: CC BY-SA 4.0 - Share with attribution
 - **Data & Statistics**: CC0 1.0 where possible
 - **Media Assets**: Varied licenses - See individual asset metadata

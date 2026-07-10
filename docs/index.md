@@ -377,7 +377,7 @@ Receive updates on new content, research, and developments in Tigray.
 
 ## :material-account-group: About Ternafit
 
-**Ternafit NGO** is a Swedish-Ethiopian organization dedicated to education, research, and humanitarian advocacy. This knowledge base represents years of collaboration with researchers, journalists, and Tigrayan communities worldwide.
+**Ternafit NGO** is a Swedish organization dedicated to education, research, and humanitarian advocacy. This knowledge base represents years of collaboration with researchers, journalists, and Tigrayan communities worldwide.
 
 !!! quote "Our Mission"
 

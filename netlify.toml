@@ -38,3 +38,69 @@
   from = "/admin/*"
   to = "/404.html"
   status = 404
+
+# Unified-navigation redirects: old section URLs -> new taxonomy slugs
+[[redirects]]
+  from = "/geography/*"
+  to = "/land/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/war-memorial/*"
+  to = "/war/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/history-culture/*"
+  to = "/history/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/economy/*"
+  to = "/society/economy/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/demographics/*"
+  to = "/society/demographics/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/education-health/*"
+  to = "/society/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/07-current-affairs/*"
+  to = "/current-affairs/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/08-downloads/*"
+  to = "/resources/downloads/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/current/*"
+  to = "/current-affairs/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/05-history-culture/*"
+  to = "/history/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/06-war-memorial/*"
+  to = "/war/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/faq/*"
+  to = "/about/faq/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/contact/*"
+  to = "/about/contact/:splat"
+  status = 301
