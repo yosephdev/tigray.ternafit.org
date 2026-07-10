@@ -1,7 +1,7 @@
 # Humanitarian Crisis
 
 !!! abstract "Navigation"
-    **Section**: [The Tigray War (2020-2022)](../06-war-memorial.md) | **Previous**: [Human Rights Atrocities](human-rights-atrocities.md) | **Next**: [Economic Devastation](economic-devastation.md)
+    **Section**: [The Tigray War (2020-2022)](index.md) | **Previous**: [Human Rights Atrocities](human-rights-atrocities.md) | **Next**: [Economic Devastation](economic-devastation.md)
 
 !!! warning "Humanitarian Emergency"
     This section documents one of the world's worst humanitarian crises of the 21st century, including man-made famine, healthcare collapse, and mass displacement. Content based on UN and international humanitarian organization reports.

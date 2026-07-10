@@ -1,7 +1,7 @@
 # The Path to War: Political Tensions (2018-2020)
 
 !!! abstract "Navigation"
-    **Section**: [The Tigray War (2020-2022)](../06-war-memorial.md) | **Next**: [Conflict Overview & Key Actors](conflict-overview.md)
+    **Section**: [The Tigray War (2020-2022)](index.md) | **Next**: [Conflict Overview & Key Actors](conflict-overview.md)
 
 !!! warning "Content Advisory"
     This section contains detailed information about political tensions and events leading to armed conflict. Content is based on verified sources and international reporting.

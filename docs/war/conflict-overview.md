@@ -1,7 +1,7 @@
 # Conflict Overview & Key Actors
 
 !!! abstract "Navigation"
-    **Section**: [The Tigray War (2020-2022)](../06-war-memorial.md) | **Previous**: [The Path to War](path-to-war.md) | **Next**: [Human Rights Atrocities](human-rights-atrocities.md)
+    **Section**: [The Tigray War (2020-2022)](index.md) | **Previous**: [The Path to War](path-to-war.md) | **Next**: [Human Rights Atrocities](human-rights-atrocities.md)
 
 !!! warning "Content Advisory"
     This section contains detailed information about armed conflict, military operations, and war casualties. Content is based on verified international sources and documentation.

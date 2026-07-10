@@ -1,7 +1,7 @@
 # Economic Devastation
 
 !!! abstract "Navigation"
-    **Section**: [The Tigray War (2020-2022)](../06-war-memorial.md) | **Previous**: [Humanitarian Crisis](humanitarian-crisis.md) | **Next**: [The Fragile Peace & Aftermath](fragile-peace.md)
+    **Section**: [The Tigray War (2020-2022)](index.md) | **Previous**: [Humanitarian Crisis](humanitarian-crisis.md) | **Next**: [The Fragile Peace & Aftermath](fragile-peace.md)
 
 !!! warning "Economic Crisis"
     This section documents the complete economic collapse of Tigray during the 2020-2022 war, including poverty statistics, infrastructure destruction, and recovery challenges. Based on World Bank, UN, and government assessments.

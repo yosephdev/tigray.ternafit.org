@@ -1,7 +1,7 @@
 # Human Rights Atrocities
 
 !!! abstract "Navigation"
-    **Section**: [The Tigray War (2020-2022)](../06-war-memorial.md) | **Previous**: [Conflict Overview](conflict-overview.md) | **Next**: [Humanitarian Crisis](humanitarian-crisis.md)
+    **Section**: [The Tigray War (2020-2022)](index.md) | **Previous**: [Conflict Overview](conflict-overview.md) | **Next**: [Humanitarian Crisis](humanitarian-crisis.md)
 
 !!! danger "Content Warning"
     This section contains detailed documentation of war crimes, mass killings, sexual violence, and other serious human rights violations. Reader discretion is advised. Content is based on verified international investigations and survivor testimonies.
