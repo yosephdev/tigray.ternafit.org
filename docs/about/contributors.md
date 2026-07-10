@@ -5,94 +5,23 @@ description: "Contributors, researchers, and team members who make the Tigray Kn
 
 # Contributors
 
-The Tigray Knowledge Base is made possible by the dedication and expertise of hundreds of contributors from around the world. From researchers and historians to community members and volunteers, each person plays a vital role in preserving and sharing Tigray's heritage.
+The Tigray Knowledge Base is made possible by the dedication and expertise of contributors from around the world. From researchers and historians to community members and volunteers, each person plays a vital role in preserving and sharing Tigray's heritage.
 
-## Core Team
+## Current Core Team
 
 ### Leadership
-- **Executive Director**: Strategic vision and organizational leadership
+- **Executive Director & Developer**: Strategic vision, organizational leadership, and technical development
+
+### Growing Team Structure
+As the project grows, we are building our team with the following roles:
 - **Research Director**: Research methodology and content oversight
-- **Technical Director**: Platform development and infrastructure
-- **Editorial Director**: Content quality and editorial standards
+- **Technical Team**: Platform development and infrastructure
+- **Content Contributors**: Writers, editors, and subject matter experts
+- **Community Volunteers**: Contributors from Tigrayan communities worldwide
 
-### Research Team
-- **Senior Researchers**: Lead researchers for key topics
-- **Field Researchers**: On-the-ground documentation and data collection
-- **Subject Matter Experts**: Specialists in history, culture, and conflict studies
-- **Data Analysts**: Statistical analysis and data visualization
+## Become a Contributor
 
-### Technical Team
-- **Web Developers**: Platform development and maintenance
-- **Data Engineers**: Database management and data architecture
-- **UX Designers**: User experience and interface design
-- **System Administrators**: Infrastructure and security
-
-## Research Contributors
-
-### Academic Contributors
-- **Historians**: Specialists in Tigrayan and Ethiopian history
-- **Anthropologists**: Cultural and social anthropology experts
-- **Political Scientists**: Conflict and governance specialists
-- **Economists**: Economic analysis and development experts
-- **Demographers**: Population and social science researchers
-
-### Journalistic Contributors
-- **Investigative Journalists**: War crimes and human rights documentation
-- **Correspondents**: On-the-ground reporting from Tigray
-- **Editors**: Editorial oversight and fact-checking
-- **Photojournalists**: Visual documentation and photography
-
-### NGO and Humanitarian Contributors
-- **UN Personnel**: Documentation from UN agencies
-- **NGO Workers**: Humanitarian organization staff
-- **Human Rights Researchers**: Documentation and investigation
-- **Medical Professionals**: Healthcare system documentation
-
-## Community Contributors
-
-### Tigrayan Community
-- **Elders**: Oral history and traditional knowledge
-- **Survivors**: Testimonies and personal narratives
-- **Community Leaders**: Local knowledge and context
-- **Religious Leaders**: Religious history and practices
-- **Teachers and Educators**: Educational system documentation
-
-### Diaspora Contributors
-- **Diaspora Organizations**: Community coordination and support
-- **Individual Contributors**: Personal stories and resources
-- **Academic Diaspora**: Research and academic contributions
-- **Cultural Groups**: Cultural preservation efforts
-- **Youth Groups**: Young diaspora engagement
-
-## Technical Contributors
-
-### Volunteer Developers
-- **Frontend Developers**: Website interface and user experience
-- **Backend Developers**: Server-side functionality and APIs
-- **Database Developers**: Data management and optimization
-- **Security Specialists**: Platform security and privacy
-
-### Content Contributors
-- **Writers**: Content creation and documentation
-- **Editors**: Content editing and quality control
-- **Translators**: Language translation and localization
-- **Fact-Checkers**: Verification and accuracy checking
-
-## Institutional Contributors
-
-### Academic Institutions
-- **Universities**: Research partnerships and academic support
-- **Research Centers**: Specialized research and documentation
-- **Libraries**: Archival support and digital preservation
-- **Museums**: Cultural heritage documentation
-
-### International Organizations
-- **UN Agencies**: Data sharing and collaboration
-- **Human Rights Organizations**: Documentation and advocacy
-- **Cultural Organizations**: Heritage preservation support
-- **Foundations**: Funding and institutional support
-
-## How to Contribute
+We are actively seeking contributors from all backgrounds to help build the Tigray Knowledge Base. Whether you're a researcher, developer, writer, or community member, your contribution matters.
 
 ### For Researchers
 - Submit your research for inclusion
@@ -134,7 +63,7 @@ The Tigray Knowledge Base is made possible by the dedication and expertise of hu
 - Privacy concerns are respected
 - Community wishes are honored
 
-## Become a Contributor
+## How to Become a Contributor
 
 We welcome contributions from anyone who shares our commitment to accurate, respectful documentation of Tigray. To become a contributor:
 

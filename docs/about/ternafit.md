@@ -48,12 +48,11 @@ Ternafit NGO was established in response to the devastating 2020-2022 war in Tig
 
 ## Leadership
 
-### Board of Directors
-- **Executive Director**: Provides strategic leadership and oversight
-- **Board Members**: International experts in human rights, history, and humanitarian affairs
-- **Advisory Council**: Subject matter experts from academia and civil society
+### Current Leadership
+- **Executive Director & Developer**: Strategic leadership, oversight, and technical development
 
-### Key Personnel
+### Building Our Team
+As the organization grows, we are developing:
 - **Research Director**: Leads documentation and research initiatives
 - **Technical Director**: Manages digital infrastructure and platforms
 - **Communications Director**: Oversees outreach and public engagement
@@ -89,45 +88,44 @@ Our flagship digital platform providing comprehensive documentation of:
 
 ## Partners and Collaborators
 
-### International Organizations
+### Data Sources and References
+Our documentation draws from verified sources including:
 - United Nations agencies (OCHA, WHO, UNHCR)
 - Human rights organizations (Amnesty International, Human Rights Watch)
 - Cultural heritage organizations (UNESCO, ICOMOS)
 - Academic institutions and research centers
 
-### Local Partners
-- Tigrayan community organizations
-- Religious institutions
-- Cultural associations
-- Educational institutions
-
-### Diaspora Communities
-- Tigrayan diaspora organizations worldwide
-- Cultural associations in host countries
-- Individual contributors and volunteers
-- Academic researchers of Tigrayan origin
+### Seeking Partners and Collaborators
+We are building partnerships with:
+- Academic institutions and research centers
+- International NGOs and humanitarian organizations
+- Cultural heritage organizations
+- Tigrayan community organizations worldwide
+- Media organizations and journalists
 
 ## Funding and Sustainability
 
-### Funding Sources
-- **Individual Donations**: Support from individuals worldwide
+### Seeking Funding
+We are actively seeking:
+- **Individual Donations**: Support from individuals worldwide through our Stripe donation platform
 - **Institutional Grants**: Funding from foundations and institutions
 - **Corporate Partnerships**: Responsible corporate partnerships
 - **Government Support**: Where appropriate and in line with our mission
 
-### Financial Management
+### Financial Management Commitment
 - Transparent financial reporting
-- Regular independent audits
+- Regular independent audits as we grow
 - Efficient allocation of resources
 - Long-term sustainability planning
+- Clear documentation of funding sources and expenditures
 
 ## Impact and Achievements
 
-### Quantitative Impact
-- **500,000+**: Annual visitors to the Tigray Knowledge Base
-- **1,200+**: Research citations of our documentation
-- **50+**: Countries reached by our work
-- **200+**: Contributors and volunteers worldwide
+### Current Status
+- **Growing Audience**: Visitors from around the world using the knowledge base
+- **Building Community**: Growing network of contributors and supporters
+- **International Reach**: Users accessing from multiple countries
+- **Content Development**: Comprehensive documentation of Tigray's history and current situation
 
 ### Qualitative Impact
 - Preservation of at-risk cultural heritage

@@ -70,15 +70,19 @@ We draw from a wide range of credible sources:
 
 ## Organizational Structure
 
-### Governance
+### Current Leadership
+- **Executive Director & Developer**: Provides strategic vision, organizational leadership, and technical development
+
+### Growing Governance Structure
+As the organization grows, we are developing:
 - **Board of Directors**: International board providing oversight and strategic direction
 - **Advisory Council**: Experts in history, human rights, and humanitarian affairs
 - **Research Team**: Researchers and content specialists
 - **Technical Team**: Web development and data management
 - **Volunteer Network**: Global community of contributors and supporters
 
-### Partnerships
-We collaborate with:
+### Seeking Partnerships
+We are looking to collaborate with:
 - Academic institutions and research centers
 - International NGOs and humanitarian organizations
 - Cultural heritage organizations
@@ -88,10 +92,10 @@ We collaborate with:
 ## Transparency and Accountability
 
 ### Financial Transparency
-- Annual financial reports available to the public
 - Clear documentation of funding sources and expenditures
-- Regular audits by independent third parties
 - Transparent governance processes
+- Annual financial reports as funding allows
+- Regular audits by independent third parties (when financially viable)
 
 ### Content Accountability
 - Clear source attribution for all information
