@@ -40,7 +40,15 @@
 Support our work with a single contribution of any amount.
 
 <div class="donation-cta-buttons" style="justify-content: flex-start; margin: 2rem 0;">
-<a href="https://ternafit.org/donate" class="donation-cta-primary" target="_blank" rel="noopener">Donate Now</a>
+<a href="https://buy.stripe.com/00gcNK1Sy0fL9u86oo" class="donation-cta-primary" target="_blank" rel="noopener">Donate Now</a>
+</div>
+
+### Climate-Friendly Giving
+
+We partner with Stripe Climate to ensure your donation has a positive environmental impact. A portion of each donation goes toward carbon removal projects.
+
+<div style="margin: 2rem 0; text-align: center;">
+<iframe width="380" height="38" style="border:0;" src="https://climate.stripe.com/badge/C2MWmT?theme=dark&size=small&locale=sv-SE"></iframe>
 </div>
 
 ### Monthly Supporter {#monthly}
