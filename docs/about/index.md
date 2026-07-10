@@ -1,15 +1,15 @@
 ---
 title: "About — Section Overview"
-description: "About Ternafit NGO, our mission, contributors, FAQ, and how to support the Tigray Knowledge Base."
+description: "About Ternafit, our mission, contributors, FAQ, and how to support the Tigray Knowledge Base."
 ---
 
 # About Ternafit & the Tigray Knowledge Base
 
-The Tigray Knowledge Base is a project of **Ternafit NGO**, a Swedish-Ethiopian organization dedicated to education, research, and humanitarian advocacy. This knowledge base represents years of collaboration with researchers, journalists, and Tigrayan communities worldwide.
+The Tigray Knowledge Base is a project of **Ternafit**, a Swedish-based tech nonprofit building the digital platforms, websites, and training programs that empower Tigrayan communities and local organisations worldwide.
 
 ## What's in this section
 
-- [**Ternafit NGO**](ternafit.md) — Our organization, history, and mission.
+- [**Ternafit**](ternafit.md) — Our organization, history, and mission.
 - [**Mission & Methodology**](mission.md) — How we research, verify, and present information.
 - [**Contributors**](contributors.md) — The researchers, journalists, and community members who make this work possible.
 - [**FAQ**](faq.md) — Frequently asked questions about the knowledge base.

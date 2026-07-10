@@ -1,11 +1,11 @@
 ---
-title: "Ternafit NGO — About"
-description: "About Ternafit NGO, a Swedish-Ethiopian organization dedicated to Tigray's preservation and documentation."
+title: "Ternafit — About"
+description: "About Ternafit, a Swedish-based tech nonprofit building digital platforms and training programs for Tigrayan communities."
 ---
 
-# Ternafit NGO
+# Ternafit
 
-Ternafit NGO is a Swedish-Ethiopian non-governmental organization dedicated to the preservation, documentation, and sharing of Tigray's rich heritage and complex realities with the world.
+Ternafit is a Swedish-based tech nonprofit building the digital platforms, websites, and training programs that empower Tigrayan communities and local organisations worldwide.
 
 ## Organization Overview
 
@@ -28,7 +28,7 @@ A world where Tigray's 3,000-year history, culture, and contemporary realities a
 ## History
 
 ### Founding (2022)
-Ternafit NGO was established in response to the devastating 2020-2022 war in Tigray. The founders recognized the urgent need to:
+Ternafit was established in response to the devastating 2020-2022 war in Tigray. The founders recognized the urgent need to:
 - Document evidence of war crimes and human rights violations
 - Preserve cultural heritage at risk of destruction
 - Provide accurate information to the international community
@@ -172,7 +172,7 @@ Help us reach wider audiences by sharing our work
 
 - **Email**: contact@ternafit.org
 - **Website**: https://ternafit.org
-- **Address**: Ternafit NGO, Stockholm, Sweden
+- **Address**: Ternafit, Stockholm, Sweden
 - **Social Media**: @infoternafit (Twitter/X)
 
 ## Related Content
