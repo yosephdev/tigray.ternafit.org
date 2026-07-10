@@ -35,7 +35,6 @@ Ternafit is a Swedish-based tech nonprofit building the digital platforms, websi
 ### Evidence-Based Approach
 
 All content in the Tigray Knowledge Base is:
-
 - **Sourced**: Information comes from verified international sources, academic research, and documented testimonies
 - **Cross-referenced**: Statistics and claims are verified against multiple sources
 - **Transparent**: Uncertainties and limitations are clearly indicated
@@ -44,7 +43,6 @@ All content in the Tigray Knowledge Base is:
 ### Data Sources
 
 We draw from a wide range of credible sources:
-
 - **UN Agencies**: OCHA, WHO, UNHCR, IOM
 - **Human Rights Organizations**: Amnesty International, Human Rights Watch
 - **Academic Institutions**: Peer-reviewed research and scholarly publications
@@ -87,7 +85,6 @@ We draw from a wide range of credible sources:
 ### Growing Governance Structure
 
 As the organization grows, we are developing:
-
 - **Board of Directors**: International board providing oversight and strategic direction
 - **Advisory Council**: Experts in history, human rights, and humanitarian affairs
 - **Research Team**: Researchers and content specialists
@@ -97,7 +94,6 @@ As the organization grows, we are developing:
 ### Seeking Partnerships
 
 We are looking to collaborate with:
-
 - Academic institutions and research centers
 - International NGOs and humanitarian organizations
 - Cultural heritage organizations
