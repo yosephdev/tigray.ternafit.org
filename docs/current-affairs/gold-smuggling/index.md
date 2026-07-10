@@ -86,12 +86,14 @@ The scale of gold smuggling from Tigray is staggering by any measure:
 Multiple investigations have confirmed that senior Tigray Defense Forces (TDF) generals control the most lucrative gold mining sites in Tigray, operating with near-impunity.
 
 **How the system works:**
+
 - After the Pretoria Agreement, ex-TDF fighters were organized into mining cooperatives and allocated land. However, the generals reserved the richest gold deposits for themselves.
 - "The generals gave the less-rich lands to low-level soldiers, but kept the larger gold deposits for themselves," said Tedros Kahsay, an ex-TDF combatant who now heads security for an international NGO in Tigray, in an interview with *The Continent*.
 - The major gold sites at **Rahwa**, **Hintsats (Hitsats)**, **Meli**, and **Mato Bula** are under tight military control. Guards use reflective signals and fire warning shots to deter intruders, allowing access only to generals, trusted TDF members, selected partners, and intermediaries.
 - "The narrative that the generals gave the gold land for TDF is just a cover-up. The administration is using this as an excuse, claiming all the gold land is given to TDF," Tedros said.
 
 **General Migbey Haile** has been specifically named in multiple reports:
+
 - In March 2025, the **Ethiopian National Defense Force (ENDF)** publicly accused General Migbey of "smuggling Tigrayan gold through Eritrea for personal enrichment," among other charges.
 - Political commentator Semhal Meles Zenawi named General Migbey, suggesting that as a senior military commander, he oversees security in the very areas where illicit mining takes place. "If he is not directly involved," she argued, "he is grossly negligent in allowing the exploitation to continue."
 - General Migbey has denied the allegations. In March 2026, he stated he was "overseas for medical treatment" when confronted by *Ethiopia Observer*. The Tigray Region Bureau of Peace and Security also defended him against the ENDF's accusations.
@@ -113,6 +115,7 @@ In a July 2026 interview with Tghat Media, political commentator **Semhal Meles 
 - She also claimed that **Sudan's Rapid Support Forces (RSF)** have established bases in the Benishangul-Gumuz region to facilitate the transport of gold, illustrating how deeply entrenched these extraction networks have become nationwide.
 
 **Previous incidents involving Dawit Gebregziabher:**
+
 - In 2024, reports circulated that Dawit Gebregziabher, described as a "multi-millionaire from Tigray," had been detained in Dubai by Interpol, though the circumstances and outcome of that detention remain unclear.
 - Fetlework Gebregziabher's partner, Haile Libanos, was arrested by Ethiopian domestic intelligence in Addis Ababa in May 2025, according to *Africa Intelligence*, in what was described as part of a broader federal crackdown on the former TPLF deputy chairwoman's network.
 
@@ -187,6 +190,7 @@ Investigations by *The Reporter Ethiopia* and other outlets have identified **fo
 | **Route 4** | Cross-country through Kenya → Uganda | Regional airports → UAE |
 
 **Operational details:**
+
 - The "Shire gold market operates in parallel with the Dubai gold market," according to a Tigray Mining Bureau official. Each day, generals and warlords wait until the afternoon when Dubai gold prices are announced before conducting transactions and dispatching gold to smugglers.
 - Large buyers at Shire's black-market gold hub can purchase gold on **delayed payment terms** —” paying miners only after the gold has been smuggled abroad and sold.
 - UN and international organization vehicles are reportedly used to transport smuggled gold, exploiting their immunity from searches.
@@ -254,6 +258,7 @@ The gold trade has fueled deadly violence across Tigray:
 In a widely discussed virtual interview with Tghat Media on July 6, 2026, **Semhal Meles Zenawi** —” a political commentator and daughter of the late Prime Minister Meles Zenawi —” made several explosive allegations regarding Tigray's gold smuggling networks:
 
 **Key claims:**
+
 1. **Fetlework Gebregziabher's brother**, Dawit Gebregziabher, who resides in Eritrea, is the **key broker** facilitating gold transactions between Eritrea and the UAE.
 2. **General Migbey Haile**, as a senior military commander overseeing security in mining areas, is either directly involved or "grossly negligent" in allowing the exploitation to continue.
 3. **TPLF leadership and TDF commanders** are actively collaborating to export gold to the UAE.
@@ -268,19 +273,23 @@ In a widely discussed virtual interview with Tghat Media on July 6, 2026, **Semh
 ## Official Responses and Investigations
 
 **Tigray Interim Administration (TIA):**
+
 - The TIA under Lt. Gen. Tadesse Werede established a committee to assess the region's gold mining industry and began restructuring the Mining Bureau and Ezana Mining.
 - Gold-related activity in Tigray was reportedly suspended in mid-2025, though sources told *The Reporter* this was primarily due to a **cholera outbreak** rather than a government order.
 - The TIA has publicly "scolded" local administrations where illegal mining is taking place but has been described as unable to compel powerful military figures to cease operations.
 
 **Federal Government:**
+
 - The ENDF publicly accused General Migbey of gold smuggling in March 2025 —” a rare direct accusation by federal forces against a Tigray military commander.
 - Prime Minister Abiy Ahmed has acknowledged Shire as a hub for illicit gold.
 - The federal government claims to be implementing measures including cracking down on the illicit market, incentivizing legal suppliers, and amending ambiguous mining laws.
 
 **Eritrean Government:**
+
 - Has "vehemently denied" all allegations of gold smuggling involving its territory or military.
 
 **Industry and International:**
+
 - A 2024 report by **Khermed Law Firm**, a Tigrayan legal firm, estimated over **100,000 traditional artisanal gold miners** are operating in the region.
 - The Tigray Mining Bureau has acknowledged the crisis but says it lacks the authority to confront armed groups controlling the sites.
 - Canadian company East Africa Metals has been unable to access its own licensed mining concessions for years due to illegal occupation.
@@ -343,18 +352,18 @@ The gold that could rebuild schools, hospitals, homes, and lives instead flows t
 
 ### Key Data Sources
 
-12. **SwissAid** —” "United Arab Emirates: More Than Ever a Hub for Conflict Gold" (2024)  
+1. **SwissAid** —” "United Arab Emirates: More Than Ever a Hub for Conflict Gold" (2024)  
     [https://www.swissaid.ch/en/media/united-arab-emirates-more-than-ever-a-hub-for-conflict-gold](https://www.swissaid.ch/en/media/united-arab-emirates-more-than-ever-a-hub-for-conflict-gold)
 
-13. **Reuters** —” "Gold worth tens of billions smuggled to UAE each year, report says" (May 2024)  
+2. **Reuters** —” "Gold worth tens of billions smuggled to UAE each year, report says" (May 2024)  
     [https://www.reuters.com/world/middle-east/gold-worth-tens-billions-smuggled-uae-each-year-report-says-2024-05-29](https://www.reuters.com/world/middle-east/gold-worth-tens-billions-smuggled-uae-each-year-report-says-2024-05-29)
 
-14. **CNBC** —” "Billions of dollars of African gold smuggled into UAE yearly" (May 2024)  
+3. **CNBC** —” "Billions of dollars of African gold smuggled into UAE yearly" (May 2024)  
     [https://www.cnbc.com/2024/05/30/billions-of-dollars-of-african-gold-smuggled-into-uae-yearly-research.html](https://www.cnbc.com/2024/05/30/billions-of-dollars-of-african-gold-smuggled-into-uae-yearly-research.html)
 
-15. **Khermed Law Firm** —” Investigation report on illegal mining in Tigray (2024)
+4. **Khermed Law Firm** —” Investigation report on illegal mining in Tigray (2024)
 
-16. **In-Depth News** —” "Situation Report Horn of Africa: Shire in Tigray hub for smuggled gold"  
+5. **In-Depth News** —” "Situation Report Horn of Africa: Shire in Tigray hub for smuggled gold"  
     [https://indepthnews.net/situation-report-horn-of-africa-shire-in-tigray-hub-for-smuggled-gold](https://indepthnews.net/situation-report-horn-of-africa-shire-in-tigray-hub-for-smuggled-gold)
 
 ---
