@@ -1,5 +1,8 @@
 # Alula Aba Nega (1827-1897)
 
+![Ras Alula Aba Nega](../assets/images/ras-alula.jpg){ loading=lazy }
+<small>*Artistic illustration (AI-generated), not a photograph.*</small>
+
 !!! abstract "Article Tags"
     **Tags**: historical-figures, 19th-century, military-leaders, independence, northern-zone, mendefera, emperor-yohannes-iv, battle-of-adwa, resistance, colonialism
 
@@ -82,22 +85,22 @@ Today, Alula Aba Nega is celebrated as a hero of Ethiopian independence:
 ## Further Reading
 
 - [Emperor Yohannes IV](yohannes-iv.md) - His emperor and commander
-- [History & Culture](../05-history-culture.md) - Broader context of Tigrayan military tradition
-- [War & Memorial](../06-war-memorial.md) - Military conflicts and resistance legacy
+- [History & Culture](../history/index.md) - Broader context of Tigrayan military tradition
+- [War & Memorial](../war/index.md) - Military conflicts and resistance legacy
 
 ## Related Topics
 
 ### Military Context
 
-- **[Battle Strategies](../05-history-culture.md)** - Traditional Tigrayan military tactics
-- **[Defense Networks](../01-geography.md)** - Northern border defense systems
-- **[Regional Alliances](../05-history-culture.md)** - Inter-regional military cooperation
+- **[Battle Strategies](../history/index.md)** - Traditional Tigrayan military tactics
+- **[Defense Networks](../land/geography-topography.md)** - Northern border defense systems
+- **[Regional Alliances](../history/index.md)** - Inter-regional military cooperation
 
 ### Geographic Connections
 
-- **[Northern Zone](../01-geography.md)** - Territory under Alula's command
-- **[Mendefera Region](../01-geography.md)** - His birthplace and homeland
-- **[Border Areas](../01-geography.md)** - Strategic frontier regions
+- **[Northern Zone](../land/geography-topography.md)** - Territory under Alula's command
+- **[Mendefera Region](../land/geography-topography.md)** - His birthplace and homeland
+- **[Border Areas](../land/geography-topography.md)** - Strategic frontier regions
 
 ### Contemporary Figures
 
@@ -107,9 +110,9 @@ Today, Alula Aba Nega is celebrated as a hero of Ethiopian independence:
 
 ### Modern Legacy
 
-- **[Current Affairs](../07-current-affairs.md)** - Modern independence movements
-- **[Cultural Memory](../05-history-culture.md)** - How his legacy is preserved
-- **[Educational Impact](../04-edu-health.md)** - Teaching history in schools
+- **[Current Affairs](../current-affairs/index.md)** - Modern independence movements
+- **[Cultural Memory](../history/index.md)** - How his legacy is preserved
+- **[Educational Impact](../society/index.md)** - Teaching history in schools
 
 ---
 

@@ -129,7 +129,7 @@ Accessed 15 Sept. 2025.
 - **Check Sources**: Verify data with our cited sources
 - **Updates**: Note that online content may be updated
 
-[Full Citation Guide →](resources/citations.md)
+[Full Citation Guide →](resources/bibliography.md)
 
 ---
 
@@ -410,4 +410,4 @@ Questions about these Terms?
 
 ---
 
-**Related Documents**: [Privacy Policy](privacy-policy.md) | [FAQ](faq.md) | [Content Licenses](licenses.md) | [Contact](contact.md)
+**Related Documents**: [Privacy Policy](privacy-policy.md) | [FAQ](about/faq.md) | [Content Licenses](https://github.com/yosephdev/tigray.ternafit.org/blob/main/LICENSE) | [Contact](about/contact.md)

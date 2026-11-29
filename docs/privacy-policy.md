@@ -287,4 +287,4 @@ This Privacy Policy complies with:
 
 ---
 
-**Related Documents**: [Terms of Service](terms-of-service.md) | [Cookie Policy](#__consent) | [FAQ](faq.md) | [Contact](contact.md)
+**Related Documents**: [Terms of Service](terms-of-service.md) | [Cookie Policy](#__consent) | [FAQ](about/faq.md) | [Contact](about/contact.md)

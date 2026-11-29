@@ -64,10 +64,10 @@ Queen Gudit's legacy extends far beyond her historical existence to become a pow
 
 ## Further Reading
 
-- [Axumite Kingdom](../history/axumite-kingdom.md) - The empire that Queen Gudit challenged
+- [Axumite Kingdom](../history/aksumite-empire.md) - The empire that Queen Gudit challenged
 - [King Ezana](king-ezana.md) - Earlier Axumite ruler who established Christianity
-- [Zagwe Dynasty](../history/zagwe-dynasty.md) - Political formation that emerged after Axumite decline
-- [Ethiopian Orthodox Church](../culture/religion.md) - Religious institution affected by her campaigns
+- [Zagwe Dynasty](../history/medieval-period.md) - Political formation that emerged after Axumite decline
+- [Ethiopian Orthodox Church](../culture/faith-religion.md) - Religious institution affected by her campaigns
 
 ---
 

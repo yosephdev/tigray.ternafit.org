@@ -5,6 +5,9 @@ description: "Traditional music, arts, and contemporary cultural expression in T
 
 # Music & Arts
 
+![Krar and masinko](../assets/images/krar-and-masinko.jpg){ loading=lazy }
+<small>*Artistic illustration (AI-generated), not a photograph.*</small>
+
 Tigray has a rich tradition of music and arts that spans centuries, blending ancient heritage with contemporary expression. From the haunting melodies of traditional liturgical music to the vibrant rhythms of modern Tigrean pop, Tigrayan artistic expression reflects the region's history, faith, and resilience.
 
 ## Traditional Music

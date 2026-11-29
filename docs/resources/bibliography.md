@@ -62,7 +62,7 @@ Comprehensive bibliography of academic sources on Tigray studies.
 
 **Note:** This bibliography is being compiled from academic sources worldwide.
 
-For downloadable resources, see the main [Resources section](../08-downloads.md).
+For downloadable resources, see the main [Resources section](../resources/downloads.md).
 
 ---
 

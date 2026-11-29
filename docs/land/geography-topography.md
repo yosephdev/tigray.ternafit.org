@@ -1,7 +1,7 @@
 # Geography & Topography
 
 !!! abstract "Navigation"
-    **Section**: [The Land](../01-geography.md) | **Next**: [Geology & Natural Resources](geology-resources.md) | **Maps**: [Interactive Maps](../geography/maps.md)
+    **Section**: [The Land](index.md) | **Next**: [Climate & Environment](climate-environment.md) | **Maps**: [Interactive Maps](interactive-maps.md)
 
 !!! info "Foundation Knowledge"
     The physical landscape of Tigray is not a passive backdrop to its history but an active agent that has profoundly shaped its cultural development, political destiny, and the resilience of its people.
@@ -308,4 +308,4 @@ Tigray's dramatic geography has been both fortress and vulnerability—a landsca
 
 The geography of Tigray has fundamentally shaped its history, culture, and contemporary challenges. From providing natural defenses that enabled ancient civilizations to thrive, to creating vulnerabilities that conflicts have exploited, the physical landscape remains central to understanding Tigray's past, present, and future.
 
-**Next**: [Geology & Natural Resources →](geology-resources.md)
+**Next**: [Climate & Environment →](climate-environment.md)

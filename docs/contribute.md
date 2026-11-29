@@ -8,7 +8,7 @@ We welcome contributions from scholars, researchers, community members, and anyo
 
 ### 1. Read Our Editorial Standards
 
-Please review our [editorial policy](about.md#editorial-standards) to understand our requirements for accuracy, neutrality, and sourcing.
+Please review our [editorial policy](about/mission.md) to understand our requirements for accuracy, neutrality, and sourcing.
 
 ### 2. Check Existing Content
 
@@ -229,6 +229,6 @@ Contributors must:
 
 ---
 
-**Ready to contribute?** Start by choosing one of our [stub articles](stubs.md) to expand, or propose a new article by emailing us!
+**Ready to contribute?** Start by choosing one of our [content priorities](#content-priorities) to expand, or propose a new article by emailing us!
 
 *Last updated: January 2026*

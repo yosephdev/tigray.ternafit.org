@@ -1,257 +1,75 @@
-# 🏛️ Tigray Knowledge Base
+# Tigray Knowledge Base
 
-<div align="center">
+An open, evidence-led knowledge base about Tigray—its land, people, history, culture, conflict, and recovery.
 
-![Tigray Knowledge Base](/assets/images/hero-image.svg)
+- Website: [tigray.ternafit.org](https://tigray.ternafit.org)
+- Organization: [Ternafit](https://ternafit.org)
+- Contributing guide: [CONTRIBUTING.md](CONTRIBUTING.md)
+- License: [LICENSE](LICENSE)
 
-**The World's Most Comprehensive Digital Archive of Tigray, Ethiopia**
+## Purpose
 
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Ftigray.ternafit.org&style=for-the-badge&label=Live%20Site)](https://tigray.ternafit.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/yosephdev/tigray.ternafit.org?style=for-the-badge&color=green)](https://github.com/yosephdev/tigray.ternafit.org/commits/main)
-[![MkDocs Material](https://img.shields.io/badge/MkDocs-Material-526CFE?style=for-the-badge&logo=markdown)](https://squidfunk.github.io/mkdocs-material/)
+The project makes carefully structured information about Tigray easier to find, read, cite, and preserve. It is intended for community members, students, educators, researchers, journalists, and anyone seeking a documented starting point for further study.
 
-[🌐 **Visit Live Site**](https://tigray.ternafit.org) • [📚 **Documentation**](docs/) • [🤝 **Contribute**](CONTRIBUTING.md) • [🐛 **Report Issue**](https://github.com/yosephdev/tigray.ternafit.org/issues)
+The knowledge base is a living archive. Content should distinguish sourced evidence from interpretation, acknowledge uncertainty, and treat traumatic material with care.
 
-*A project by [Ternafit NGO](https://ternafit.org)*
+## Collections
 
-</div>
+- **The Land** — geography, climate, administrative regions, and maps
+- **People & Society** — demography, economy, education, and health
+- **History** — early kingdoms, Aksum, medieval history, and the modern era
+- **The Tigray War** — conflict documentation, humanitarian impact, and aftermath
+- **Culture & Diaspora** — language, faith, heritage, arts, foodways, and diaspora
+- **Current Affairs** — recovery, international response, and ongoing investigations
+- **Research Desk** — academic sources, bibliography, datasets, maps, and downloads
 
-## 📖 Overview
+## Technology
 
-The **Tigray Knowledge Base** is an authoritative, multimedia-rich platform documenting every facet of Tigray, Ethiopia. Built and maintained by Ternafit NGO, this resource serves as the definitive digital repository for researchers, journalists, policymakers, students, and anyone seeking verified information about this historic region.
+The site uses [MkDocs](https://www.mkdocs.org/) with the Material theme. A custom landing page is promoted to the site root by the build hook in `hooks/redesign_homepage.py`. The generated static site is deployed to Cloudflare Pages.
 
-### 🎯 Mission Statement
->
-> To preserve, document, and disseminate the rich cultural heritage, complex history, and contemporary realities of Tigray through an accessible, evidence-based, and ethically-maintained knowledge platform.
+```text
+docs/       Knowledge-base articles and assets
+redesign/   Custom landing page
+hooks/      MkDocs build hooks
+mkdocs.yml  Navigation, plugins, and theme configuration
+site/       Generated build output (not source)
+```
 
-## ✨ Key Features
+## Local development
 
-| Category | Features |
-|----------|----------|
-| **📊 Data & Analytics** | Interactive charts, downloadable datasets, real-time statistics |
-| **🗺️ Geography** | Detailed interactive maps, administrative boundaries, GIS data |
-| **📜 History & Culture** | Ancient civilizations to modern history, cultural heritage sites |
-| **👥 Demographics** | Population statistics, ethnic composition, social indicators |
-| **💼 Economy** | Sector analysis, trade statistics, development metrics |
-| **🎓 Education & Health** | Institutional directories, system analyses, healthcare infrastructure |
-| **⚖️ Governance** | Current affairs, political structure, legal frameworks |
-| **🔍 Discovery** | Full-text search, advanced filtering, citation management |
-
-## 🚀 Quick Start
-
-### Prerequisites
-
-- Python 3.8+
-- Git
-- Modern web browser
-
-### Local Development Setup
+Requirements: Python 3.12 and Git.
 
 ```bash
-# 1. Clone repository
-git clone https://github.com/yosephdev/tigray.ternafit.org.git
-cd tigray.ternafit.org
-
-# 2. Create virtual environment
 python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
+# Windows
+venv\Scripts\activate
+# macOS/Linux
+source venv/bin/activate
 
-# 3. Install dependencies
 pip install -r requirements.txt
-
-# 4. Launch development server
 mkdocs serve
-
-# 5. Open browser to:
-# http://localhost:8000
 ```
 
-### Production Build
+Open `http://127.0.0.1:8000`.
+
+## Production build
 
 ```bash
-mkdocs build  # Outputs to `site/` directory
+mkdocs build --clean --strict
 ```
 
-## 🏗️ Architecture
+The output is written to `site/`.
 
-### Technology Stack
+## Contributing
 
-- **Static Site Generator**: MkDocs with Material theme
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+)
-- **Data Visualization**: Plotly.js, Vega-Lite
-- **Mapping**: Leaflet.js with OpenStreetMap
-- **Hosting**: Cloudflare (CDN, SSL, CI/CD)
-- **Version Control**: Git & GitHub
+Corrections, stronger sources, translations, accessibility improvements, and technical contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the site’s [mission and methodology](docs/about/mission.md) before submitting a change.
 
-### Project Structure
+For sensitive testimony, personal information, or unpublished records, contact Ternafit before opening a public issue or pull request.
 
-```
-tigray.ternafit.org/
-├── docs/                    # Main content directory (MkDocs)
-│   ├── index.md            # MkDocs home (overwritten by the redesign landing page)
-│   ├── land/               # The Land: geography, climate, admin divisions, maps
-│   ├── society/            # People & Society: demographics, economy, education, health
-│   ├── history/            # History: ancient, Aksumite, medieval, modern, post-1991
-│   ├── war/                # The Tigray War (2020–2022) documentation
-│   ├── culture/            # Culture & Diaspora
-│   ├── current-affairs/    # Current Affairs: situation reports, TPLF brief, investigations
-│   ├── resources/          # Resources: library, datasets, maps, downloads
-│   ├── about/              # About Ternafit, mission, contributors, FAQ, contact
-│   ├── support.md          # Support Us / donate
-│   └── assets/             # Media & data files (css, js, images, data, maps)
-├── redesign/               # Custom landing page (HTML/CSS/JS) promoted to site root by a hook
-├── hooks/                  # MkDocs build hooks
-├── mkdocs.yml              # Configuration & unified navigation taxonomy
-├── requirements.txt        # Python dependencies
-└── README.md               # This file
-```
+## Attribution
 
-## 🤝 Contributing Guidelines
+Public GitHub contributor data is generated from commit history. The repository currently attributes code contributions only to the maintainers represented in that history. The website’s human-contributor policy is documented in [docs/about/contributors.md](docs/about/contributors.md).
 
-We welcome contributions from researchers, developers, designers, and subject matter experts.
+## License
 
-### Contribution Areas
-
-- **📝 Content Creation**: Research articles, data analysis, historical documentation
-- **💻 Code Development**: Feature implementation, bug fixes, performance optimization
-- **🎨 UI/UX Design**: Interface improvements, accessibility enhancements
-- **📊 Data Curation**: Dataset collection, verification, visualization
-- **🌐 Translation**: Content localization (Tigrinya, Amharic, Arabic, etc.)
-- **🔍 Quality Assurance**: Fact-checking, proofreading, technical review
-
-### Contribution Workflow
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/description`)
-3. Implement changes following our style guide
-4. Test thoroughly (content accuracy & technical functionality)
-5. Commit with descriptive messages (`git commit -m 'Add: [feature] description'`)
-6. Push to your fork (`git push origin feature/description`)
-7. Submit a Pull Request with detailed description
-
-## 💝 Support & Funding
-
-The Tigray Knowledge Base is maintained by volunteers and supported through donations. Your contribution helps us:
-
-- 🌍 Maintain servers and hosting infrastructure
-- 📚 Acquire research materials and data sources
-- 🔍 Conduct fact-checking and verification
-- 🛠️ Develop new features and improvements
-- 🌐 Translate content into multiple languages
-
-### 🤲 How to Support
-
-You can support this project through:
-
-| Platform | Link | Purpose |
-|----------|------|---------|
-| **GitHub Sponsors** | [Sponsor yosephdev](https://github.com/sponsors/yosephdev) | Direct monthly support |
-| **Open Collective** | [tigray-knowledge-base](https://opencollective.com/tigray-knowledge-base) | Transparent collective funding |
-| **Buy Me a Coffee** | [buymeacoffee.com/tigraykb](https://buymeacoffee.com/tigraykb) | One-time donations |
-| **Custom Donation** | [Ternafit NGO](https://ternafit.org/donate) | Organization-wide support |
-
-### Other Ways to Contribute
-
-Not able to donate financially? You can still help:
-
-- **⭐ Star the repository** on GitHub
-- **🔗 Share** the project with researchers and institutions
-- **📝 Contribute** content, code, or documentation
-- **🐛 Report** issues and suggest improvements
-- **🌐 Translate** content into other languages
-
-### Funding Transparency
-
-All funds received through these platforms are used exclusively for:
-
-1. Hosting and infrastructure costs ($50-100/month)
-2. Domain registration and SSL certificates ($30/year)
-3. Data acquisition and research materials
-4. Development tools and services
-5. Community outreach and promotion
-
-*Note: Ternafit NGO is a registered non-profit organization. Donations may be tax-deductible in some jurisdictions.*
-
-### Quality Standards
-
-- ✅ **Accuracy**: All claims must be verifiable with cited sources
-- ✅ **Neutrality**: Maintain objective, balanced perspectives
-- ✅ **Accessibility**: WCAG 2.1 AA compliance for all content
-- ✅ **Performance**: Optimized loading times (<3s on 3G)
-- ✅ **Security**: No sensitive personal information
-
-## 📄 Licensing
-
-### Code
-
-- **Repository Code**: MIT License - Open source with attribution
-
-### Content
-
-- **Text & Articles**: CC BY-SA 4.0 - Share with attribution
-- **Data & Statistics**: CC0 1.0 where possible
-- **Media Assets**: Varied licenses - See individual asset metadata
-
-## 🏢 About Ternafit NGO
-
-Ternafit is a registered non-governmental organization committed to:
-
-- **Cultural Preservation**: Documenting and protecting Tigrayan heritage
-- **Educational Advancement**: Supporting academic research and public education
-- **Humanitarian Response**: Providing aid during crises and recovery
-- **Community Development**: Fostering sustainable social progress
-- **Digital Advocacy**: Leveraging technology for social good
-
-## 📞 Support & Contact
-
-### Technical Support
-
-- **Documentation**: [docs/](docs/) - Detailed guides and tutorials
-- **Issue Tracker**: [GitHub Issues](https://github.com/yosephdev/tigray.ternafit.org/issues) - Bug reports
-- **Discussions**: [GitHub Discussions](https://github.com/yosephdev/tigray.ternafit.org/discussions) - Q&A
-
-### Organizational Contact
-
-- **Website**: [ternafit.org](https://ternafit.org)
-- **Project Site**: [tigray.ternafit.org](https://tigray.ternafit.org)
-- **Email**: See contact form on organization website
-
-## 🙏 Acknowledgments
-
-### Contributors
-
-Thanks to all researchers, developers, and volunteers who have contributed their expertise.
-
-### Data Sources
-
-- Academic institutions and research organizations
-- Government and international agency publications
-- Verified community-submitted information
-
-### Technology Partners
-
-- Open-source software communities
-- Cloud infrastructure providers
-- Educational institutions supporting research
-
-## 📈 Version History
-
-| Version | Date | Key Changes |
-|---------|------|-------------|
-| v2.1.0 | Jan 2026 | Fixed Vega-Lite rendering, restructured assets, added datasets |
-| v2.0.0 | Aug 2025 | Complete redesign with professional branding |
-| v1.5.0 | Jul 2025 | Added interactive data visualizations |
-| v1.0.0 | Jun 2025 | Initial public release |
-
----
-
-<div align="center">
-
-Preserving Heritage • Empowering Knowledge • Building Community
-
-[⭐ Star on GitHub](https://github.com/yosephdev/tigray.ternafit.org) • [📢 Share on Twitter](https://twitter.com/intent/tweet?text=Check%20out%20the%20Tigray%20Knowledge%20Base&url=https://tigray.ternafit.org) • [📧 Contact Us](https://ternafit.org)
-
-© 2026 Ternafit NGO. All rights reserved where applicable.
-
-</div>
+See [LICENSE](LICENSE). Individual media and third-party source materials may have separate rights or attribution requirements.

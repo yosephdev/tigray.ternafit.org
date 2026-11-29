@@ -1,5 +1,8 @@
 # Emperor Yohannes IV (1837-1889)
 
+![Emperor Yohannes IV](../assets/images/emperor-yohannes.jpg){ loading=lazy }
+<small>*Artistic illustration (AI-generated), not a photograph.*</small>
+
 !!! abstract "Article Tags"
     **Tags**: historical-figures, 19th-century, military-leaders, axum, ethiopian-empire, christianity, independence, central-zone
 
@@ -64,9 +67,9 @@ Today, Emperor Yohannes IV is remembered as one of Ethiopia's greatest leaders. 
 
 ## Further Reading
 
-- [Tigray Geography](../01-geography.md) - Geographic context of Emperor Yohannes IV's homeland
-- [History & Culture](../05-history-culture.md) - Historical and religious context of his reign
-- [War & Memorial](../06-war-memorial.md) - Military conflicts and legacy
+- [Tigray Geography](../land/geography-topography.md) - Geographic context of Emperor Yohannes IV's homeland
+- [History & Culture](../history/index.md) - Historical and religious context of his reign
+- [War & Memorial](../war/index.md) - Military conflicts and legacy
 
 ## Related Historical Figures
 
@@ -76,9 +79,9 @@ Today, Emperor Yohannes IV is remembered as one of Ethiopia's greatest leaders. 
 
 ## Geographic Connections
 
-- **Tembien Woreda** - See [Central Zone](../01-geography.md#administrative-divisions) for details on his birthplace
-- **Axum** - [Historical significance](../05-history-culture.md) of his coronation site
-- **Mekelle** - Modern regional capital, see [Demographics](../02-demographics.md)
+- **Tembien Woreda** - See [Central Zone](../land/administrative-divisions.md) for details on his birthplace
+- **Axum** - [Historical significance](../history/index.md) of his coronation site
+- **Mekelle** - Modern regional capital, see [Demographics](../society/demographics.md)
 
 ---
 

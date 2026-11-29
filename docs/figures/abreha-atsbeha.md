@@ -83,9 +83,9 @@ Contemporary historians approach Abreha and Atsbeha with methodological caution 
 ## Further Reading
 
 - [King Ezana](king-ezana.md) - Contemporary Axumite ruler and Christian convert
-- [Axumite Kingdom](../history/axumite-kingdom.md) - Historical context of their reign
-- [Ethiopian Orthodox Church](../culture/religion.md) - Religious tradition that venerates them
-- [Church of Our Lady Mary of Zion](../religious/mary-of-zion.md) - Important Axumite Christian site
+- [Axumite Kingdom](../history/aksumite-empire.md) - Historical context of their reign
+- [Ethiopian Orthodox Church](../culture/faith-religion.md) - Religious tradition that venerates them
+- [Church of Our Lady Mary of Zion](../culture/faith-religion.md) - Important Axumite Christian site
 
 ---
 

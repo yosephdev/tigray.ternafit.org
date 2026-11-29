@@ -1,7 +1,10 @@
 # The Tigrayan People
 
+![Tibeb weaving](../assets/images/art-of-tibeb.jpg){ loading=lazy }
+<small>*Artistic illustration (AI-generated), not a photograph.*</small>
+
 !!! abstract "Navigation"
-    **Section**: [Culture & People](../05-history-culture.md) | **Next**: [Language & Literature](language-literature.md) | **Related**: [History](../history/ancient-tigray.md)
+    **Section**: [Culture & People](../history/index.md) | **Next**: [Language & Literature](language-literature.md) | **Related**: [History](../history/ancient-tigray.md)
 
 !!! info "Cultural Foundation"
     Understanding Tigrayan culture requires appreciation of a society built on ancient traditions, deep faith, community resilience, and a powerful connection to land and heritage that has sustained the people through millennia of challenges.

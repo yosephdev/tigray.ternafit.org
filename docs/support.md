@@ -168,7 +168,7 @@ We're building our community of monthly supporters. Join us today!
 
 *Your recurring support helps us maintain and expand this free educational resource.*
 
-[View Full Supporter List →](supporters.md){ .md-button .md-button--outline }
+[View Full Supporter List →](about/contributors.md){ .md-button .md-button--outline }
 
 ---
 
@@ -202,7 +202,7 @@ You can help without donating money:
 
     Reference the knowledge base in academic papers and journalism.
 
-    [Citation Guide →](resources/citations.md)
+    [Citation Guide →](resources/bibliography.md)
 
 - **🤝 Partner With Us**
   
@@ -210,7 +210,7 @@ You can help without donating money:
 
     Collaborate on research projects or educational initiatives.
 
-    [Partnership Opportunities →](partnerships.md)
+    [Partnership Opportunities →](about/contact.md)
 
 </div>
 
@@ -235,7 +235,7 @@ You can help without donating money:
 **Email**: <support@ternafit.org>  
 *We are a volunteer-run organization. Email response time is typically 2–5 business days.*
 
-[Frequently Asked Questions →](faq.md){ .md-button .md-button--outline }
+[Frequently Asked Questions →](about/faq.md){ .md-button .md-button--outline }
 
 ---
 
@@ -258,4 +258,4 @@ Your support today helps ensure this knowledge base remains free and accessible 
 
 ---
 
-**Related Pages**: [About Us](about.md) | [Contribute](contribute.md) | [FAQ](faq.md) | [Contact](contact.md)
+**Related Pages**: [About Us](about/index.md) | [Contribute](contribute.md) | [FAQ](about/faq.md) | [Contact](about/contact.md)

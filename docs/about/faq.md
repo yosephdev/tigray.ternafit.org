@@ -1,370 +1,111 @@
 ---
 title: "Frequently Asked Questions"
-description: "Answers to common questions about the Tigray Knowledge Base, its content, and how to use it."
----
-# Frequently Asked Questions (FAQ) —“
-
-Get answers to common questions about the Tigray Knowledge Base, its content, and how to use it effectively.
-
+description: "Answers to common questions about the Tigray Knowledge Base: who runs it, how content is sourced, how to cite it, and how to contribute or donate."
 ---
 
-## ðŸ“š About the Knowledge Base
+# Frequently Asked Questions
+
+## About the knowledge base
+
+??? question "What is the Tigray Knowledge Base?"
+
+    An open, free reference about Tigray — its land, people, history, culture, the 2020–2022 war, and current affairs. It is run by [Ternafit](ternafit.md), a small, volunteer-run tech nonprofit registered in Sweden.
 
 ??? question "How is this different from Wikipedia?"
 
-    While Wikipedia provides general information, the Tigray Knowledge Base offers:
-    
-    - **Deeper Coverage**: Specialized, comprehensive content focused exclusively on Tigray
-    - **Academic Rigor**: All content is verified with academic sources and citations
-    - **War Documentation**: Extensive primary source documentation of recent conflicts
-    - **Interactive Data**: Live charts, maps, and downloadable datasets
-    - **Tigrinya Content**: Bilingual support for diaspora communities
-    - **Curated Resources**: Professional curation by researchers and subject matter experts
-    
-    Think of us as the academic reference library while Wikipedia is the general encyclopedia.
+    Wikipedia is a general encyclopedia written by anyone. This knowledge base focuses only on Tigray, is maintained by a small editorial team, and brings together history, culture, humanitarian reporting, and research guides in one place. We encourage you to use both — and to follow the sources we cite.
 
-??? question "Can I cite this in academic papers?"
+??? question "Is the content neutral?"
 
-    **Yes, absolutely!** The Tigray Knowledge Base is a credible academic resource. Here's how to cite:
-    
-    **MLA Format**:
-    ```
-    "Article Title." Tigray Knowledge Base, Ternafit NGO, Year. URL.
-    ```
-    
-    **APA Format**:
-    ```
-    Ternafit NGO. (Year). Article title. Tigray Knowledge Base. URL
-    ```
-    
-    **Chicago Format**:
-    ```
-    Ternafit NGO. "Article Title." Tigray Knowledge Base. Accessed Date. URL.
-    ```
-    
-    [Full Citation Guide —†’](resources/citations.md)
+    We aim for accuracy, fairness, and transparency. On contested topics, especially the war and current politics, we attribute claims to named sources, distinguish verified facts from allegations, and say clearly when something is unknown. Read our [Mission & Methodology](mission.md). If you think a page is inaccurate or one-sided, please [tell us](contact.md).
 
 ??? question "How is information verified?"
 
-    Our verification process includes:
-    
-    1. **Primary Sources**: UN reports, WHO data, academic research
-    2. **Cross-Referencing**: Multiple independent sources for all claims
-    3. **Expert Review**: Content reviewed by subject matter experts
-    4. **Source Attribution**: Every statistic and claim includes citations
-    5. **Update Protocol**: Regular reviews and updates as new data emerges
-    6. **Transparency**: Methodology documented for all data collection
-    
-    [View Our Methodology —†’](resources/methodology.md)
+    - We prefer primary sources, peer-reviewed research, and reports from established humanitarian and human-rights organisations.
+    - Claims about the war and current events are attributed to a named source and dated.
+    - We do not publish figures we cannot trace to a source. If you find one, please report it so we can verify or remove it.
+    - Pages are reviewed and updated as new information becomes available.
 
-??? question "Who funds this project?"
+??? question "How current is the information?"
 
-    The Tigray Knowledge Base is funded through:
-    
-    - **Individual Donations**: 68% of funding
-    - **Institutional Grants**: 22% of funding
-    - **Corporate Sponsorships**: 10% of funding
-    
-    We maintain complete independence from any government or political organization.
-    
-    [View Financial Transparency —†’](support.md#our-financial-transparency)
+    Current-affairs pages carry the date they were last reviewed. The most recent updates are on [Renewed Conflict (2026)](../current-affairs/renewed-conflict-2026.md) and [Situation Reports](../current-affairs/situation-reports.md). History and culture pages change less often but are corrected whenever errors are found.
 
-??? question "Is this website free to use?"
+??? question "Why are some images labelled as illustrations?"
 
-    **Yes, completely free!** We believe knowledge should be accessible to everyone. There are no:
-    
-    - —Œ Subscription fees
-    - —Œ Paywalls
-    - —Œ Login requirements (except for contributors)
-    - —Œ Download limits
-    - —Œ Regional restrictions
-    
-    We're supported entirely by donations from users like you.
-    
-    [Support Our Mission —†’](support.md)
+    Some pages use artistic illustrations to set the scene. They are labelled "Artistic illustration (AI-generated), not a photograph" and should never be treated as documentary evidence. We would much rather use real, properly licensed photographs — if you can share some, see [Contribute](../contribute.md).
 
----
+## Using the site
 
-## ðŸ” Using the Knowledge Base
+??? question "How do I find something?"
 
-??? question "How do I search for specific information?"
+    - Use the **search** box at the top of every page.
+    - Browse by section from the top navigation.
+    - Use the [Site Map](../sitemap.md) for a full list of pages, or [Tags](../tags.md) to find related articles.
 
-    **Multiple search options**:
-    
-    1. **Built-in Search**: Use the search bar in the top navigation (ðŸ”)
-    2. **Tag Browsing**: Browse content by tags on the [Tags page](tags.md)
-    3. **Site Map**: Navigate the complete structure on the [Site Map](sitemap.md)
-    4. **Category Pages**: Use main navigation menu for broad topics
-    
-    **Search Tips**:
-    - Use specific terms (e.g., "Mekelle population 2020")
-    - Try multiple spellings (e.g., "Tigray" vs. "Tigrai")
-    - Use quotes for exact phrases ("Pretoria Agreement")
+??? question "Can I cite this site in academic work?"
 
-??? question "Can I download data and charts?"
+    Yes, but as with any secondary source, follow our citations to the original sources wherever you can. Suggested format:
 
-    **Yes!** All data is downloadable:
-    
-    - **Charts**: Click export button on interactive charts
-    - **Datasets**: Visit the [Downloads page](08-downloads.md)
-    - **Reports**: PDF versions available for major sections
-    - **Maps**: GeoJSON and shapefiles available
-    
-    **Formats**: CSV, JSON, PDF, PNG, SVG, GeoJSON
-    
-    [Visit Downloads Center —†’](08-downloads.md)
+    ```
+    Ternafit. "Page Title." Tigray Knowledge Base. Accessed Day Month Year. URL.
+    ```
 
-??? question "Is there a mobile app?"
+    See also [Academic Sources](../resources/academic-sources.md) and the [Bibliography](../resources/bibliography.md).
 
-    Currently, we don't have a dedicated mobile app, but our website is:
-    
-    - —œ… **Fully Responsive**: Optimized for all screen sizes
-    - —œ… **Touch-Friendly**: All interactive elements work on mobile
-    - —œ… **Fast Loading**: Optimized for mobile data connections
-    - —œ… **Offline Capable**: Progressive Web App (PWA) features
-    
-    You can add the website to your home screen for an app-like experience.
+??? question "Can I download data?"
 
-??? question "Can I translate content to other languages?"
+    Yes. Files published by this site are listed on [Downloads](../resources/downloads.md). For authoritative data from other organisations — population, displacement, food security, conflict events, boundaries — see [Datasets & Data](../resources/datasets.md) and [Maps & GIS](../resources/maps-gis.md).
 
-    **Yes!** We welcome translation contributions:
-    
-    - **Currently Available**: English, Tigrinya (partial)
-    - **Needed**: Amharic, Arabic, French, Spanish
-    
-    [Contribute Translations —†’](contribute.md#translation)
+??? question "Is the site available in Tigrinya?"
 
-??? question "How often is content updated?"
+    Not yet. The site is currently in English. A Tigrinya version is a priority, and we welcome volunteer translators — see [Contribute](../contribute.md).
 
-    **Update Schedule**:
-    
-    - **Daily**: News updates and current affairs
-    - **Weekly**: Statistical data from live feeds
-    - **Monthly**: Major content additions and revisions
-    - **Quarterly**: Comprehensive reviews and audits
-    
-    Last major update: January 13, 2026
-    
-    [Subscribe to Updates —†’](/#newsletter-signup)
+??? question "Can I access the site from Ethiopia?"
 
----
+    The site is designed to load quickly on slow connections. Internet and telecommunications in Tigray have been cut or disrupted at times, including during the 2026 fighting. If you cannot reach the site, please [let us know](contact.md) once you can.
 
-## ðŸ¤ Contributing
+## Contributing
 
-??? question "How can I contribute content?"
+??? question "How can I contribute?"
 
-    **Multiple ways to contribute**:
-    
-    1. **Direct Contributions**: Submit via GitHub pull requests
-    2. **Email Submissions**: Send to contributions@ternafit.org
-    3. **Community Forum**: Discuss ideas on GitHub Discussions
-    4. **Translation**: Help translate existing content
-    5. **Data Verification**: Review and verify statistics
-    
-    [Full Contribution Guide —†’](contribute.md)
+    You can suggest corrections, propose new articles, share sources, translate, or share photographs and oral histories with the consent of the people involved. Start with the [Contribution Guide](../contribute.md).
 
-??? question "Do I need technical skills to contribute?"
+??? question "Do I need technical skills?"
 
-    **No!** We accept contributions at all skill levels:
-    
-    - **No Tech Skills**: Email us your research or corrections
-    - **Basic Skills**: Edit Markdown files on GitHub
-    - **Advanced Skills**: Contribute code, data visualizations, maps
-    
-    Our team can help format your content if needed.
-
-??? question "Will my contribution be credited?"
-
-    **Yes!** All contributors are acknowledged:
-    
-    - **Author Credit**: Listed on contributed pages
-    - **Contributors Page**: Listed on our [Contributors page](contributors.md)
-    - **GitHub Profile**: Visible in repository commit history
-    - **Academic Citations**: Citable contribution for your CV
-    
-    You can also contribute anonymously if preferred.
+    No. You can send corrections or material by email to [contact@ternafit.org](mailto:contact@ternafit.org), and our editors will handle formatting.
 
 ??? question "What content is most needed?"
 
-    **High Priority Needs**:
-    
-    - ðŸ”´ Tigrinya translations
-    - ðŸ”´ War documentation (verified testimonies)
-    - ðŸ”´ Economic recovery data (post-war)
-    - ðŸŸ¡ Historical photographs and archives
-    - ðŸŸ¡ Cultural heritage documentation
-    
-    [View Content Priorities —†’](contribute.md#priority-areas)
+    - Tigrinya translations
+    - Verified, consented testimonies and documentation
+    - Real, licensed photographs of places, culture, and heritage
+    - Current data on displacement, recovery, and services
+    - Histories of local communities and diaspora associations
 
----
+## Donations
 
-## ðŸ’° Donations & Support
+??? question "Who funds this project?"
+
+    Ternafit is funded by individual donations. We are independent of any government or political party. See [Support Us](../support.md).
+
+??? question "How do I donate?"
+
+    Donations are processed securely by Stripe through the [Support Us](../support.md) page. We never see or store your card details.
 
 ??? question "Is my donation tax-deductible?"
 
-    **It depends on your location**:
-    
-    - **ðŸ‡ºðŸ‡¸ USA**: Yes, tax-deductible (501(c)(3) status)
-    - **ðŸ‡¸ðŸ‡ª Sweden**: Yes, tax-deductible (Swedish NGO registration)
-    - **ðŸ‡¬ðŸ‡§ UK**: Yes, through Gift Aid program
-    - **ðŸ‡ªðŸ‡º EU**: Varies by country (contact us)
-    - **ðŸŒ Other**: Check with your local tax authority
-    
-    Tax receipts provided automatically for donations over $25.
+    That depends on the tax rules where you live. Please contact [support@ternafit.org](mailto:support@ternafit.org) before donating if you need a receipt for tax purposes.
 
-??? question "Where does my money go?"
+## Privacy
 
-    **2025 Budget Allocation**:
-    
-    - 45% Research & Documentation
-    - 25% Technology & Hosting
-    - 15% Translation & Localization
-    - 10% Community Outreach
-    - 5% Administrative Costs
-    
-    [View Detailed Financial Report —†’](support.md#our-financial-transparency)
+??? question "Do you track visitors?"
 
-??? question "Can I donate anonymously?"
+    We do not run advertising or sell data. See our [Privacy Policy](../privacy-policy.md) and [Cookie Policy](../cookie-policy.md).
 
-    **Yes!** You can choose to:
-    
-    - —œ… Donate without public recognition
-    - —œ… Hide your name from donor lists
-    - —œ… Receive tax receipts without public disclosure
-    
-    Just check the "Anonymous Donation" box during checkout.
+## Still have questions?
 
-??? question "Do you accept cryptocurrency?"
-
-    **Yes!** We accept:
-    
-    - —‚¿ Bitcoin (BTC)
-    - Îž Ethereum (ETH)
-    - Other major cryptocurrencies
-    
-    [Crypto Donation Instructions —†’](support.md#secure-donations)
+Email [contact@ternafit.org](mailto:contact@ternafit.org) or see the [Contact](contact.md) page.
 
 ---
 
-## ðŸ›¡ï¸ Privacy & Security
-
-??? question "Do you collect personal data?"
-
-    **Minimal data collection**:
-    
-    **We Collect**:
-    - Anonymous usage statistics (Google Analytics)
-    - Newsletter email addresses (if you subscribe)
-    - Donation information (for tax receipts)
-    
-    **We Don't Collect**:
-    - —Œ Personal browsing history
-    - —Œ Location data
-    - —Œ Device identifiers
-    - —Œ Marketing data
-    
-    [Full Privacy Policy —†’](privacy-policy.md)
-
-??? question "Is my donation information secure?"
-
-    **Yes, absolutely secure**:
-    
-    - ðŸ”’ SSL/TLS encryption for all transactions
-    - ðŸ’³ PCI DSS compliant payment processing
-    - ðŸ›¡ï¸ No storage of card details on our servers
-    - —œ… SOC 2 Type II certified partners
-    
-    We use industry-standard security practices.
-
-??? question "Can I delete my account/data?"
-
-    **Yes!** You have full data control:
-    
-    - Request data deletion via email
-    - Remove yourself from mailing lists
-    - GDPR/CCPA compliant data handling
-    
-    [Data Deletion Request —†’](mailto:privacy@ternafit.org)
-
----
-
-## ðŸŒ Regional & Language
-
-??? question "Why is some content only in English?"
-
-    We're actively working on translations! Current limitations:
-    
-    - **Priority**: English (100% complete)
-    - **In Progress**: Tigrinya (35% complete)
-    - **Planned**: Amharic, Arabic, French
-    
-    [Help Us Translate —†’](contribute.md#translation)
-
-??? question "Can I access this from Ethiopia?"
-
-    **Yes**, the website is accessible worldwide. If you experience access issues:
-    
-    1. Try using HTTPS: `https://tigray.ternafit.org`
-    2. Use a VPN if necessary
-    3. Download offline content from [Downloads page](08-downloads.md)
-    
-    [Report Access Issues —†’](contact.md)
-
-??? question "Do you have content in Tigrinya?"
-
-    **Partially available**:
-    
-    - —œ… Main homepage
-    - —œ… About page
-    - —œ… Key historical articles
-    - ðŸš§ War documentation (in progress)
-    - ðŸš§ Cultural sections (in progress)
-    
-    [View Tigrinya Content —†’](ti/)
-
----
-
-## ðŸ“ž Still Have Questions?
-
-**Can't find what you're looking for?**
-
-<div class="grid cards" markdown>
-
-- **ðŸ“§ Email Us**
-  
-    ---
-    
-    support@ternafit.org
-    
-    Response time: Within 48 hours
-
-- **ðŸ’¬ GitHub Discussions**
-  
-    ---
-    
-    Ask the community
-    
-    [Join Discussion —†’](https://github.com/yosephdev/tigray.ternafit.org/discussions)
-
-- **ðŸ¦ Social Media**
-  
-    ---
-    
-    Follow us for updates
-    
-    [Twitter](https://x.com/infoternafit) | [Facebook](https://facebook.com/ternafit)
-
-- **ðŸ“ž Phone**
-  
-    ---
-    
-    +46 (7)0 356 6108
-    
-    Mon-Fri, 9:00-17:00 CET
-
-</div>
-
----
-
-**Related Pages**: [About](about.md) | [Contribute](contribute.md) | [Support](support.md) | [Contact](contact.md) | [Site Map](sitemap.md)
-
+**Related pages:** [About](index.md) · [Contribute](../contribute.md) · [Support](../support.md) · [Contact](contact.md) · [Site Map](../sitemap.md)

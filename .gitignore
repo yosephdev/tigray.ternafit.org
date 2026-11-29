@@ -106,3 +106,4 @@ assets/maps/*.zip
 config.local.yml
 secrets.yml
 venv/lib
+.wrangler/

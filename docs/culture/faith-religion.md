@@ -5,6 +5,9 @@ description: "Orthodox Christianity, Islam, and religious traditions in Tigray."
 
 # Faith & Religion
 
+![Saint Yared](../assets/images/saint-yared.jpg){ loading=lazy }
+<small>*Artistic illustration (AI-generated), not a photograph.*</small>
+
 Tigray has a rich religious heritage spanning over 1,700 years, with Orthodox Christianity and Islam being the two dominant faiths that have shaped the region's culture, architecture, and social fabric.
 
 ## Religious Composition

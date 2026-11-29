@@ -7,7 +7,12 @@ description: "Ongoing developments in Tigray: situation reports, investigative b
 
 Stay informed with the latest developments in Tigray. From the ongoing humanitarian situation to political developments and investigative reporting, this section provides timely, evidence-based analysis of current events.
 
+!!! danger "Renewed fighting — November 2026"
+    Large-scale conflict returned to Tigray in September 2026, and federal forces retook Mekelle in early October. Read the sourced overview: **[Renewed Conflict (2026)](renewed-conflict-2026.md)**.
+
 ## What's in this section
+
+- [**Renewed Conflict (2026)**](renewed-conflict-2026.md) — How the Pretoria peace broke down: timeline, humanitarian impact, and regional dimensions.
 
 - [**Situation Reports**](situation-reports.md) — Regular updates on the humanitarian, political, and security situation in Tigray.
 - [**TPLF Property Brief**](tplf-property-brief/) — Investigative documentation of TPLF-affiliated properties in Addis Ababa and the federal confiscation campaign against Tigray.
@@ -16,8 +21,10 @@ Stay informed with the latest developments in Tigray. From the ongoing humanitar
 
 ## Featured
 
-- **[The Hidden Empire — TPLF Properties in Addis Ababa](tplf-property-brief/)** — New July 2026 investigation. Read the full 15-page brief or view the infographic summary.
-- **[Situation Report](situation-reports.md)** — Latest verified updates on humanitarian conditions.
+- **[Renewed Conflict (2026)](renewed-conflict-2026.md)** — August–November 2026 escalation, with every claim attributed.
+- **[Situation Reports](situation-reports.md)** — Dated updates, most recently November 2026.
+- **[Gold Smuggling Investigation](gold-smuggling/index.md)** — Investigative brief on gold extraction and trade.
+- **[The Hidden Empire — TPLF Properties in Addis Ababa](tplf-property-brief/)** — July 2026 investigation, with full brief and infographic summary.
 
 ## Related sections
 

@@ -1,7 +1,7 @@
 # Curated Digital Library
 
 !!! abstract "Section Overview"
-    **Section**: [Resources](../08-downloads.md) | **Related**: [Academic Articles](academic-articles.md) | [Bibliography](bibliography.md)
+    **Section**: [Resources](../resources/downloads.md) | **Related**: [Academic Articles](academic-sources.md) | [Bibliography](bibliography.md)
 
 !!! info "Digital Archive"
     This curated digital library serves as a gateway to deeper scholarly and journalistic inquiry about Tigray. Each entry provides annotated sources with direct links where available, forming the intellectual foundation for the comprehensive knowledge base.
@@ -371,4 +371,4 @@ This digital library is regularly updated with:
 !!! tip "Research Support"
     For assistance with research questions or accessing specific sources, contact our research team through the [Contribute](../contribute.md) page. We can help locate specific materials or suggest additional sources for particular research needs.
 
-**Related Resources**: [Academic Articles →](academic-articles.md) | [Bibliography →](bibliography.md) | [Maps & Data →](maps-data.md)
+**Related Resources**: [Academic Articles →](academic-sources.md) | [Bibliography →](bibliography.md) | [Maps & Data →](maps-gis.md)

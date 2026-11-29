@@ -367,7 +367,10 @@ The signing of the Cessation of Hostilities Agreement (CoHA) in Pretoria, South 
 
 ---
 
-!!! warning "Current Status Assessment (July 2026)"
+!!! danger "Update — November 2026: the peace broke down"
+    Fighting between the ENDF and Tigrayan forces resumed on 1 August 2026 and escalated into a large-scale offensive from 23 September. Federal and allied forces retook Mekelle on 3–4 October, and Ethiopia and Eritrea severed diplomatic relations on 1 October. See **[Renewed Conflict (2026)](../current-affairs/renewed-conflict-2026.md)**.
+
+!!! warning "Status Assessment (July 2026, before the escalation)"
     
     **Agreement Status**: Partially implemented with serious backsliding
     

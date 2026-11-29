@@ -1,7 +1,7 @@
 # Ancient Tigray: D'mt & Aksum
 
 !!! abstract "Navigation"
-    **Section**: [History](../05-history-culture.md) | **Next**: [Medieval Era & Shifting Power](medieval-era.md) | **Related**: [Historical Figures](../figures/king-ezana.md)
+    **Section**: [History](../history/index.md) | **Next**: [Medieval Era & Shifting Power](medieval-period.md) | **Related**: [Historical Figures](../figures/king-ezana.md)
 
 !!! info "Cradle of Civilization"
     Tigray is widely regarded as the cradle of Ethiopian civilization, where the political, religious, and cultural foundations of the ancient state were first laid. This section explores the remarkable kingdoms of D'mt and Aksum that established Tigray's central role in Horn of Africa history.
@@ -279,4 +279,4 @@ The kingdom of D'mt laid crucial foundations for subsequent civilizations:
 
 The ancient civilizations of D'mt and Aksum established Tigray as one of Africa's most significant centers of early state formation, international commerce, and cultural achievement. Their legacy continues to shape Tigrayan identity and Ethiopian national consciousness, making preservation of this heritage crucial for understanding both regional and continental history.
 
-**Next**: [Medieval Era & Shifting Power →](medieval-era.md)
+**Next**: [Medieval Era & Shifting Power →](medieval-period.md)

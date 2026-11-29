@@ -52,40 +52,40 @@ King Ezana is venerated as a saint by the Orthodox Tewahedo Churches, with his f
 ## Further Reading
 
 - [Abreha and Atsbeha](abreha-atsbeha.md) - Earlier Christian rulers of Axum
-- [History & Culture](../05-history-culture.md) - The broader historical context of Ezana's empire
+- [History & Culture](../history/index.md) - The broader historical context of Ezana's empire
 - [Emperor Yohannes IV](yohannes-iv.md) - Later Ethiopian emperor who defended Christian tradition
 
 ## Related Topics
 
 ### Archaeological Heritage
 
-- **[Axum Archaeological Sites](../05-history-culture.md)** - Physical remains of Ezana's kingdom
-- **[Ancient Inscriptions](../05-history-culture.md)** - Ezana's stone monuments and texts
-- **[Coin Collections](../05-history-culture.md)** - Numismatic evidence of his reign
+- **[Axum Archaeological Sites](../history/index.md)** - Physical remains of Ezana's kingdom
+- **[Ancient Inscriptions](../history/index.md)** - Ezana's stone monuments and texts
+- **[Coin Collections](../history/index.md)** - Numismatic evidence of his reign
 
 ### Religious Heritage
 
-- **[Orthodox Christianity](../05-history-culture.md)** - Religious tradition established during Ezana's reign
-- **[Church Architecture](../05-history-culture.md)** - Early Christian building traditions
-- **[Religious Festivals](../05-history-culture.md)** - Christian celebrations with ancient roots
+- **[Orthodox Christianity](../history/index.md)** - Religious tradition established during Ezana's reign
+- **[Church Architecture](../history/index.md)** - Early Christian building traditions
+- **[Religious Festivals](../history/index.md)** - Christian celebrations with ancient roots
 
 ### Geographic Context
 
-- **[Central Zone](../01-geography.md)** - Location of ancient Axum
-- **[Historical Borders](../01-geography.md)** - Extent of the Axumite Kingdom
-- **[Trade Routes](../03-economy.md)** - Ancient commercial networks
+- **[Central Zone](../land/geography-topography.md)** - Location of ancient Axum
+- **[Historical Borders](../land/geography-topography.md)** - Extent of the Axumite Kingdom
+- **[Trade Routes](../society/economy.md)** - Ancient commercial networks
 
 ### Cultural Impact
 
-- **[Language Development](../05-history-culture.md)** - Ge'ez script and literature
-- **[Art and Architecture](../05-history-culture.md)** - Axumite artistic traditions
-- **[Modern Identity](../05-history-culture.md)** - How Ezana's legacy shapes contemporary culture
+- **[Language Development](../history/index.md)** - Ge'ez script and literature
+- **[Art and Architecture](../history/index.md)** - Axumite artistic traditions
+- **[Modern Identity](../history/index.md)** - How Ezana's legacy shapes contemporary culture
 
 ### Contemporary Connections
 
-- **[Educational Curriculum](../04-edu-health.md)** - Teaching ancient history
-- **[Tourism Sites](../03-economy.md)** - Economic impact of historical heritage
-- **[Cultural Preservation](../07-current-affairs.md)** - Modern efforts to protect Axumite sites
+- **[Educational Curriculum](../society/index.md)** - Teaching ancient history
+- **[Tourism Sites](../society/economy.md)** - Economic impact of historical heritage
+- **[Cultural Preservation](../current-affairs/index.md)** - Modern efforts to protect Axumite sites
 
 ---
 

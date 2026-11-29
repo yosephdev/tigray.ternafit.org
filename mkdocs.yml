@@ -1,9 +1,24 @@
 site_name: "Tigray Knowledge Base – Ternafit"
 site_url: https://tigray.ternafit.org
-site_description: "The most comprehensive, authoritative, and multimedia-rich knowledge base on Tigray, Ethiopia"
+site_description: "An open, evidence-led knowledge base about Tigray—its land, people, history, culture, conflict, and recovery."
 site_author: "Ternafit NGO"
 # Force rebuild for Twitter handle deployment
 docs_dir: docs
+exclude_docs: |
+  /about.md
+  /current-affairs.md
+  /demographics.md
+  /downloads.md
+  /economy.md
+  /edu-health.md
+  /geography.md
+  /history-culture.md
+  /stubs.md
+  /war-memorial.md
+  /current/
+  /demographics/
+  /geography/
+  /tools/
 # repo_url: https://github.com/yosephdev/tigray.ternafit.org
 # repo_name: yosephdev/tigray.ternafit.org
 # edit_uri: edit/main/docs/
@@ -44,7 +59,7 @@ theme:
     - content.tooltips
     - header.autohide
   font:
-    text: Inter
+    text: Manrope
     code: JetBrains Mono
 
 nav:
@@ -112,6 +127,7 @@ nav:
 
   - Current Affairs:
       - current-affairs/index.md
+      - Renewed Conflict (2026): current-affairs/renewed-conflict-2026.md
       - Situation Reports: current-affairs/situation-reports.md
       - TPLF Property Brief:
           - current-affairs/tplf-property-brief/index.md
@@ -201,6 +217,8 @@ plugins:
       zoomable: true
       draggable: true
   - git-revision-date-localized:
+      exclude:
+        - tools/**
       enable_creation_date: true
       type: timeago
       custom_format: "%d. %B %Y"
@@ -268,4 +286,5 @@ extra_css:
   - assets/css/custom.css
   - assets/css/enhanced.css
   - assets/css/tigray-kb.css
+  - assets/css/platform.css
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.css

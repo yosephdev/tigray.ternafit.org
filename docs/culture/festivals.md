@@ -5,6 +5,9 @@ description: "Religious festivals, cultural celebrations, and the Ethiopian cale
 
 # Festivals & Calendar
 
+![Timket celebration](../assets/images/timkat.jpg){ loading=lazy }
+<small>*Artistic illustration (AI-generated), not a photograph.*</small>
+
 Tigray follows the Ethiopian Orthodox calendar and celebrates a rich array of religious and cultural festivals throughout the year. These festivals are deeply woven into the social fabric, bringing communities together in celebration, reflection, and renewal.
 
 ## The Ethiopian Calendar
