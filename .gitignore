@@ -3,6 +3,7 @@ site/
 .devin
 # MkDocs Material social-card plugin cache
 .cache/
+.claude
 
 # AI Workflow & Implementation tracking (development only)
 docs/ai-workflow.md
