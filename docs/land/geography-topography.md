@@ -127,7 +127,7 @@ Tigray's dramatic geography has been both fortress and vulnerability—a landsca
 - **Historical Pattern**: Continuous settlement for millennia
 
 #### Urban Centers
-- **Mekelle**: Regional capital and largest city (500,000+ population)
+- **Mekelle**: Regional capital and largest city (no census since 2007; population estimates vary widely)
 - **Adigrat**: Important northern city
 - **Aksum**: Historic and religious center
 - **Adwa**: Commercial and administrative center

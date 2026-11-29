@@ -166,9 +166,9 @@ We are looking to collaborate with:
 
 For questions about our mission, methodology, or to collaborate with us, please contact us at:
 
-- **Email**: <contact@ternafit.org>
+- **Email**: <info@ternafit.org>
 - **Website**: <https://ternafit.org>
-- **Address**: Ternafit, Stockholm, Sweden
+- **Address**: Ternafit, Jungfrugatan 1F, 641 31 Katrineholm, Sweden
 
 ## Related Content
 

@@ -72,7 +72,7 @@ description: "Answers to common questions about the Tigray Knowledge Base: who r
 
 ??? question "Do I need technical skills?"
 
-    No. You can send corrections or material by email to [contact@ternafit.org](mailto:contact@ternafit.org), and our editors will handle formatting.
+    No. You can send corrections or material by email to [info@ternafit.org](mailto:info@ternafit.org), and our editors will handle formatting.
 
 ??? question "What content is most needed?"
 
@@ -94,7 +94,7 @@ description: "Answers to common questions about the Tigray Knowledge Base: who r
 
 ??? question "Is my donation tax-deductible?"
 
-    That depends on the tax rules where you live. Please contact [support@ternafit.org](mailto:support@ternafit.org) before donating if you need a receipt for tax purposes.
+    That depends on the tax rules where you live. Please contact [info@ternafit.org](mailto:info@ternafit.org) before donating if you need a receipt for tax purposes.
 
 ## Privacy
 
@@ -104,7 +104,7 @@ description: "Answers to common questions about the Tigray Knowledge Base: who r
 
 ## Still have questions?
 
-Email [contact@ternafit.org](mailto:contact@ternafit.org) or see the [Contact](contact.md) page.
+Email [info@ternafit.org](mailto:info@ternafit.org) or see the [Contact](contact.md) page.
 
 ---
 

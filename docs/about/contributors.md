@@ -1,108 +1,47 @@
 ---
 title: "Contributors — About"
-description: "Contributors, researchers, and team members who make the Tigray Knowledge Base possible."
+description: "Who builds and maintains the Tigray Knowledge Base, and how you can contribute."
 ---
 
 # Contributors
 
-The Tigray Knowledge Base is made possible by the dedication and expertise of contributors from around the world. From researchers and historians to community members and volunteers, each person plays a vital role in preserving and sharing Tigray's heritage.
+## Who maintains the knowledge base
 
-## Current Core Team
+The Tigray Knowledge Base is built and maintained by [Ternafit](ternafit.md), a small, volunteer-led nonprofit in Katrineholm, Sweden.
 
-### Leadership
-- **Executive Director & Developer**: Strategic vision, organizational leadership, and technical development
+- **Editor and developer:** Yoseph Berhane Gebremedhin, Founder and Executive Director of Ternafit.
+- **Governance:** Ternafit's board (Mebrat Gebru and Julian Bergman).
 
-### Growing Team Structure
-As the project grows, we are building our team with the following roles:
-- **Research Director**: Research methodology and content oversight
-- **Technical Team**: Platform development and infrastructure
-- **Content Contributors**: Writers, editors, and subject matter experts
-- **Community Volunteers**: Contributors from Tigrayan communities worldwide
+Individual contributors who send corrections, sources, translations, or material are credited here with their permission. Contributors may also choose to stay anonymous.
 
-## Become a Contributor
+## How to contribute
 
-We are actively seeking contributors from all backgrounds to help build the Tigray Knowledge Base. Whether you're a researcher, developer, writer, or community member, your contribution matters.
+We welcome help from anyone who shares our commitment to accurate, respectful documentation of Tigray:
 
-### For Researchers
-- Submit your research for inclusion
-- Provide peer-reviewed articles and papers
-- Volunteer as a subject matter expert
-- Share data and findings
+- **Researchers:** suggest sources, review pages in your area of expertise, or share published work.
+- **Community members:** share local knowledge, family and community histories, or photographs — always with the consent of the people involved.
+- **Translators:** help build a Tigrinya edition of the site.
+- **Everyone:** report errors, outdated figures, or broken links.
 
-### For Community Members
-- Share personal stories and testimonies
-- Contribute photographs and documents
-- Provide local knowledge and context
-- Help identify important cultural sites
+Read the [Contribution Guide](../contribute.md) and [Mission & Methodology](mission.md), then email [info@ternafit.org](mailto:info@ternafit.org).
 
-### For Technical Contributors
-- Contribute code to our open-source projects
-- Help improve the platform
-- Report bugs and suggest features
-- Join our developer community
+## Safety and ethics
 
-### For General Contributors
-- Help with translation and localization
-- Assist with fact-checking
-- Share the project with your networks
-- Provide feedback and suggestions
+- **Consent** is required for any testimony, photograph, or personal information.
+- **Anonymity** is available to contributors who need it, and we remove identifying details where publication could put someone at risk.
+- **Do no harm:** we will not publish material that could endanger survivors, witnesses, or communities.
 
-## Contributor Recognition
+## Attribution
 
-### Recognition Categories
-- **Core Contributors**: Regular, substantial contributions
-- **Research Contributors**: Academic and research contributions
-- **Community Contributors**: Community-based contributions
-- **Technical Contributors**: Platform and technical contributions
-- **Supporters**: Financial and in-kind support
+- Contributions are credited as the contributor wishes: by name, by initials, or anonymously.
+- Sources are always cited on the page where they are used.
 
-### Attribution Policy
-- All contributors are appropriately credited
-- Specific contributions are acknowledged
-- Permission is obtained for all contributions
-- Privacy concerns are respected
-- Community wishes are honored
+## Related
 
-## How to Become a Contributor
-
-We welcome contributions from anyone who shares our commitment to accurate, respectful documentation of Tigray. To become a contributor:
-
-1. **Review our guidelines** at [Mission & Methodology](mission.md)
-2. **Contact us** at contributors@ternafit.org
-3. **Complete our contributor agreement**
-4. **Join our contributor community**
-5. **Start contributing to areas of expertise**
-
-## Contributor Safety and Ethics
-
-### Safety Considerations
-- **Anonymity**: Option for anonymous contribution when needed
-- **Security**: Protection of sensitive information
-- **Consent**: Informed consent for all contributions
-- **Privacy**: Respect for personal privacy
-- **Risk Assessment**: Careful consideration of potential risks
-
-### Ethical Guidelines
-- **Accuracy**: Commitment to truthful documentation
-- **Respect**: Respect for all individuals and communities
-- **Consent**: Informed consent for documentation
-- **Cultural Sensitivity**: Respect for cultural practices
-- **Do No Harm**: Ensuring contributions do not cause harm
-
-## Contact for Contributors
-
-For questions about contributing or to join our contributor community:
-
-- **Email**: contributors@ternafit.org
-- **Website**: https://ternafit.org/contribute
-- **GitHub**: https://github.com/ternafit/tigray-knowledge-base
-
-## Related Content
-
-- [About Ternafit](ternafit.md) — Our organization
-- [Mission & Methodology](mission.md) — Our approach and standards
-- [Contact](contact.md) — Get in touch
-- [Contribute](../contribute.md) — How to contribute
+- [About Ternafit](ternafit.md)
+- [Mission & Methodology](mission.md)
+- [Contribute](../contribute.md)
+- [Contact](contact.md)
 
 ---
-*Last updated: July 10, 2026*
+*Last updated: 29 November 2026*

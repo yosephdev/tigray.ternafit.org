@@ -16,8 +16,8 @@ Understanding Tigray's people — their demographics, economic activity, educati
 
 ## Featured
 
-- **[War Impact on Education](../war/)** — The war's devastating effect on Tigray's school system, with over 80% of schools damaged.
-- **[Health Crisis Aftermath](../war/humanitarian-crisis.md)** — The destruction of 86% of health facilities and ongoing humanitarian needs.
+- **[War Impact on Education](../war/)** — The war's devastating effect on Tigray's school system, with schools closed for about two years and many damaged or occupied.
+- **[Health Crisis Aftermath](../war/humanitarian-crisis.md)** — The looting and destruction of health facilities and ongoing humanitarian needs.
 
 ## Related sections
 

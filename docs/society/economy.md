@@ -1,147 +1,78 @@
 ---
 title: "Economy — People & Society"
-description: "Economic indicators, sectors, trade, agriculture, and post-war recovery in Tigray as of July 2026."
+description: "How people in Tigray make a living: farming, livestock, industry, mining, trade, and tourism, and how war and drought have affected the economy."
+tags:
+  - society
+  - economy
 ---
 
 # Economy
 
-This page provides economic data and analysis for Tigray, covering key sectors, trade, and development indicators as of July 2026.
+!!! note "About figures"
+    There are no reliable, regularly published economic statistics for Tigray alone, such as regional GDP, unemployment, or poverty rates. This page describes the structure of the economy and what credible sources have reported. It does not give invented precise figures. If you know of an authoritative dataset, please [tell us](../about/contact.md).
 
-## Quick Facts (July 2026)
+## A farming economy
 
-- **Regional GDP:** $3.8 billion (2026 estimate, up from $3.2B in 2024)
-- **GDP Growth Rate:** +3.5% (2025-2026 recovery phase)
-- **Main Exports:** Sesame, Livestock, Gold, Khat
-- **Agriculture Share:** 48% of economy (slight increase due to recovery)
-- **Unemployment Rate:** 21% (improved from 23% in 2024)
-- **Inflation Rate:** 18% (still elevated but decreasing from 22% in 2024)
-- **Poverty Rate:** 68% (down from 72% in 2024, still very high)
+Most Tigrayans live from **smallholder farming**, usually combining crops and livestock on small plots of land, often less than one hectare per household.
 
-## Economic Recovery Progress (2022-2026)
+- **Highland crops:** teff, wheat, barley, sorghum, maize, finger millet, and pulses such as chickpeas, lentils, and faba beans.
+- **Western lowlands:** the plains around **Humera** were Tigray's most productive commercial farming area, known for **sesame** — one of Ethiopia's main exports — as well as sorghum and cotton. Western Tigray has been outside regional control since 2020.
+- **Livestock:** cattle, sheep, goats, donkeys, and camels in the lowlands. Oxen pull the plough, so losing them is a disaster for a farming family.
+- **Honey:** Tigray has a long beekeeping tradition and is known for its high-quality white honey.
+- **Irrigation:** small-scale irrigation from dams, wells, and river diversions grew greatly after the 1990s, alongside large-scale soil and water conservation. See [Climate & Environment](../land/climate-environment.md).
 
-The region has been gradually recovering from the catastrophic economic destruction of the 2020-2022 war:
+Farming depends on a single main rainy season, so harvests are very exposed to drought, as the failed rains of 2026 showed.
 
-| Year | GDP (Billions) | Growth Rate | Unemployment | Poverty Rate | Key Development |
-|------|----------------|------------|--------------|--------------|-----------------|
-| 2020 | $4.5 billion | -8.5% | 15% | 45% | Pre-war peak |
-| 2022 | $2.1 billion | -53% | 35% | 85% | War-induced collapse |
-| 2024 | $3.2 billion | +12% | 23% | 72% | Early recovery |
-| 2025 | $3.5 billion | +9% | 22% | 70% | Stabilization |
-| 2026 | $3.8 billion | +8% | 21% | 68% | Continued recovery |
+## Industry
 
-## Key Economic Sectors
+From the 1990s, Tigray developed one of the larger industrial bases among Ethiopia's regions, much of it owned by **EFFORT** (Endowment Fund for the Rehabilitation of Tigray), a conglomerate linked to the TPLF. Major plants included:
 
-### Agriculture
-- **Share of GDP:** 48% (dominant sector)
-- **Main Crops:** Sesame, teff, barley, sorghum, pulses
-- **Livestock:** Cattle, sheep, goats, camels
-- **Challenges:** Land degradation, climate change, conflict damage
-- **Recovery:** Gradual restoration of agricultural land and irrigation systems
+- **Messebo Cement** (Mekelle)
+- **Almeda Textile** (Adwa)
+- **Addis Pharmaceutical Factory** (Adigrat)
+- **Sheba Leather** (Wukro)
+- **Mesfin Industrial Engineering** (Mekelle)
 
-### Services
-- **Share of GDP:** 35% (growing sector)
-- **Key Areas:** Trade, transport, telecommunications, education, health
-- **Urban Centers:** Mekelle as commercial hub
-- **Recovery:** Restoration of banking and financial services
+Many of these facilities were damaged, looted, or shut down during the [2020–2022 war](../war/economic-devastation.md), and they had only partly restarted before the [2026 fighting](../current-affairs/renewed-conflict-2026.md).
 
-### Industry
-- **Share of GDP:** 17% (smallest sector)
-- **Key Industries:** Construction, manufacturing, mining
-- **Challenges:** Infrastructure destruction, energy shortages
-- **Recovery:** Slow reconstruction of industrial facilities
+## Mining
 
-## Trade and Commerce
+Tigray has deposits of **gold**, especially in the north-west, as well as limestone for cement, marble, and other minerals. Since the war, **informal and artisanal gold mining** has expanded rapidly, raising concerns about environmental damage, child labour, and illicit trade. See [Gold Smuggling Investigation](../current-affairs/gold-smuggling/index.md).
 
-### Export Commodities
-- **Sesame Seeds:** Major export commodity
-- **Livestock:** Cattle, sheep, goats to Middle East
-- **Gold:** Artisanal and small-scale mining
-- **Khat:** Regional trade commodity
+## Trade and services
 
-### Import Dependencies
-- **Food Products:** Wheat, cooking oil, sugar
-- **Fuel:** Petroleum products
-- **Manufactured Goods:** Consumer goods, machinery
-- **Construction Materials:** Cement, steel
+- **Mekelle** is the commercial centre, with links to Addis Ababa, the Afar region, and Djibouti.
+- **Cross-border trade** with Eritrea, through towns such as Zalambessa, flourished briefly after the 2018 border opening, then stopped.
+- **Salt** from the Afar lowlands has been traded into the highlands by caravan for centuries.
+- **Remittances** from the [diaspora](../culture/diaspora.md) support many households.
 
-## Infrastructure Recovery
+## Tourism
 
-### Transportation
-- **Road Network:** 60% restored (up from 40% in 2022)
-- **Air Transport:** Mekelle airport operational
-- **Public Transport:** Bus services partially restored
+Before 2020, tourism was growing, built on **Aksum**, the **rock-hewn churches** of Gheralta and Atsbi, **Debre Damo**, **Yeha**, and Mekelle as a gateway to the Danakil Depression. The war ended this industry, and it has not recovered.
 
-### Energy
-- **Electricity Access:** 65% of pre-war levels
-- **Rural Electrification:** 30% coverage
-- **Challenges:** Grid damage, fuel shortages
+## The economy under war and siege
 
-### Communications
-- **Mobile Coverage:** 80% restored
-- **Internet Access:** 70% of pre-war levels
-- **Banking Services:** Major banks operational in urban areas
+During the 2020–2022 war, Tigray was cut off from banking, electricity, telecommunications, fuel, and most trade for almost two years. Factories, farms, irrigation, and health and education facilities were destroyed or looted. Cash ran out, prices soared, and the economy largely collapsed into subsistence and aid. See [Economic Devastation](../war/economic-devastation.md).
 
-## Employment and Labor
+Partial recovery followed the November 2022 [Pretoria Agreement](../war/fragile-peace.md): services returned, banks reopened, and some factories restarted. But cash shortages, the loss of Western Tigray's farmland, very high youth unemployment, and falling aid continued. See [Post-War Recovery](../current-affairs/post-war-recovery.md).
 
-### Unemployment Challenges
-- **Youth Unemployment:** 35% (particularly acute)
-- **Female Unemployment:** 28% (higher than male)
-- **Informal Sector:** 60% of workforce employed informally
-- **Returnee Integration:** Former combatants requiring livelihood support
+## 2026: drought and renewed conflict
 
-### Skills and Education
-- **Literacy Rate:** 45% (declined from 52% pre-war)
-- **Technical Training:** Skills development programs ongoing
-- **University Enrollment:** Recovering to 70% of pre-war levels
+In 2026, two shocks hit together:
 
-## Poverty and Inequality
+- **El Niño** brought historically poor rains, delaying the harvest and causing crop failures in parts of South, East, and Central Tigray.
+- **Renewed fighting** from September disrupted roads, fuel, cash, and markets. Ethiopia's fuel prices rose 63% between April and October 2026 (*Mixed Migration Centre*).
 
-### Poverty Distribution
-- **Rural Poverty:** 75% (higher than urban)
-- **Urban Poverty:** 55% (still very high)
-- **Extreme Poverty:** 35% living below $1.90/day
-- **Food Insecurity:** 28% facing severe food insecurity
+FEWS NET expects Emergency (IPC Phase 4) food-security outcomes in some areas of Tigray in early 2027.
 
-### Economic Disparities
-- **Urban-Rural Gap:** Significant divide in income and services
-- **Gender Gap:** Women disproportionately affected by poverty
-- **Regional Variations:** Western zones most affected by conflict
+## Sources and further data
 
-## Reconstruction and Development
-
-### International Support
-- **World Bank:** Reconstruction loans and technical assistance
-- **European Union:** Development cooperation resuming
-- **UN Agencies:** Humanitarian-development nexus programs
-- **Bilateral Donors:** Support from various countries
-
-### Private Sector Recovery
-- **Small Enterprises:** Gradual restart of businesses
-- **Investment Climate:** Slow improvement in investor confidence
-- **Diaspora Investment:** Remittances and business investments
-- **Microfinance:** Credit programs for small businesses
-
-## Challenges and Risks
-
-### Current Risks (July 2026)
-- **Political Instability:** Ongoing tensions affecting economic confidence
-- **Cash Shortages:** Bank liquidity constraints affecting business operations
-- **Infrastructure Gaps:** Incomplete restoration of key infrastructure
-- **Climate Change:** Droughts and environmental degradation
-- **Humanitarian Crisis:** Continued need affecting economic productivity
-
-### Long-term Challenges
-- **Debt Burden:** Reconstruction financing requirements
-- **Human Capital Loss:** Skills gap due to war casualties and displacement
-- **Market Access:** Limited integration with regional and global markets
-- **Institutional Capacity:** Governance and administrative constraints
-
-## Related Content
-
-- [People & Society Overview](index.md) — Section home
-- [Demographics](demographics.md) — Population and human capital data
-- [Health](health.md) — Health system and workforce
-- [Education](education.md) — Education and skills development
+- FEWS NET, [Ethiopia food-security reporting](https://fews.net/east-africa/ethiopia).
+- Mixed Migration Centre, ["Renewed hostilities in northern Ethiopia"](https://reliefweb.int/report/ethiopia/renewed-hostilities-northern-ethiopia-mixed-migration-consequences), October 2026.
+- [Datasets & Data](../resources/datasets.md#economy-and-development) — national economic data sources.
 
 ---
-*Last updated: July 10, 2026*
+
+**Related:** [Demographics](demographics.md) · [Economic Devastation](../war/economic-devastation.md) · [Post-War Recovery](../current-affairs/post-war-recovery.md)
+
+*Last updated: 29 November 2026*

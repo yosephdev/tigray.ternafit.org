@@ -33,7 +33,7 @@ The [Pretoria Cessation of Hostilities Agreement](../war/fragile-peace.md) of No
 
 Human Rights Watch reported in April 2026 that ethnic Tigrayans in Western Tigray still faced arbitrary detention and restrictions on movement, work, and services, and that conditions were not conducive to safe return. Recovery elsewhere in Tigray was slow, with limited reconstruction and very high unemployment, especially among demobilised young people (Mixed Migration Centre).
 
-At the regional level, relations between Ethiopia and Eritrea had deteriorated sharply since 2023, driven in large part by Ethiopia's openly stated ambition to secure access to the Red Sea, which Eritrea regards as a red line. Government drone strikes in Tigray were reported as early as January 2026.
+At the regional level, relations between Ethiopia and Eritrea had deteriorated sharply since 2023, driven in large part by Ethiopia's openly stated ambition to secure access to the Red Sea, which Eritrea regards as a red line. Inside Tigray, the TPLF had split after 2023. Its Debretsion-led faction took control of Mekelle offices in March 2025 and replaced the federally backed interim administration in May 2026, while federally aligned Tigrayan groups such as the Tigray Peace Forces formed on the Tigray–Afar border. Clashes in Tselemti in January 2026 led Ethiopian Airlines to suspend flights to Tigray, and government drone strikes were reported the same month. See [Post-Conflict Politics](../war/post-conflict-politics.md).
 
 ## Timeline of the escalation
 

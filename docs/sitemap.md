@@ -98,6 +98,5 @@ Use this index to move through the active collections of the Tigray Knowledge Ba
 - [Privacy Policy](privacy-policy.md)
 - [Terms of Service](terms-of-service.md)
 - [Cookie Policy](cookie-policy.md)
-- [Repository License](https://github.com/yosephdev/tigray.ternafit.org/blob/main/LICENSE)
 
 If you find a missing or outdated route, please [contact the team](about/contact.md) or [submit a correction](contribute.md).

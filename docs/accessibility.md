@@ -21,7 +21,7 @@ Some legacy interactive visualisations and third-party embeds (e.g. mapping and 
 
 If you encounter a barrier or have a suggestion that would help you use the site, please contact us:
 
-- **Email**: accessibility@ternafit.org
+- **Email**: info@ternafit.org
 - **Web**: [Contact Ternafit](https://tigray.ternafit.org/about/contact/)
 
 We aim to respond to accessibility feedback within 10 business days.

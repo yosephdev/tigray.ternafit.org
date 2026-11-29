@@ -9,7 +9,7 @@ We welcome corrections, contributions, partnership enquiries, and feedback from 
 
 ## General Enquiries
 
-- **Email**: contact@ternafit.org
+- **Email**: info@ternafit.org
 - **Organization**: [Ternafit NGO](https://ternafit.org)
 - **Project Site**: [tigray.ternafit.org](https://tigray.ternafit.org)
 

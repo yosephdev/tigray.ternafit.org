@@ -52,28 +52,16 @@ Many of our articles are currently "stubs" (brief summaries). You can help by:
 
 ## Submission Process
 
-### Option 1: GitHub (Recommended for Technical Users)
+### Option 1: Email (recommended)
 
-1. **Fork** the repository: [tigray.ternafit.org](https://github.com/yosephdev/tigray.ternafit.org)
-2. **Create** a new branch for your contribution
-3. **Edit** or create markdown files in the `docs/` folder
-4. **Submit** a pull request with a clear description of changes
-5. **Respond** to editorial feedback during review
-
-### Option 2: Email Submission
-
-1. **Write** your article in plain text or Word format
+1. **Write** your correction or article in plain text, Word, or Markdown
 2. **Include** all sources with full citations
-3. **Send** to: <knowledge@ternafit.org>
-4. **Include** "Knowledge Base Contribution" in subject line
+3. **Send** to <info@ternafit.org> with "Knowledge Base Contribution" in the subject line
+4. **Respond** to editorial feedback during review
 
-### Option 3: Collaborative Editing
+### Option 2: Direct editing (regular contributors)
 
-For major contributions or ongoing collaboration:
-
-1. **Contact** us at <knowledge@ternafit.org>
-2. **Discuss** your planned contribution
-3. **Receive** direct editing access if appropriate
+The site's source files are kept in a private repository. Regular contributors and technical volunteers can be given direct editing access. Email <info@ternafit.org> to discuss your planned contribution.
 
 ## Article Requirements
 
@@ -213,8 +201,7 @@ Use academic citation format:
 
 ## Questions?
 
-- **Email**: <knowledge@ternafit.org>
-- **GitHub Issues**: [Ask questions publicly](https://github.com/yosephdev/tigray.ternafit.org/issues)
+- **Email**: <info@ternafit.org>
 - **Response Time**: 2-3 business days
 
 ## Code of Conduct
@@ -231,4 +218,4 @@ Contributors must:
 
 **Ready to contribute?** Start by choosing one of our [content priorities](#content-priorities) to expand, or propose a new article by emailing us!
 
-*Last updated: January 2026*
+*Last updated: November 2026*

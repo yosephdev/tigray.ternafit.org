@@ -12,9 +12,11 @@ Tigray has a rich religious heritage spanning over 1,700 years, with Orthodox Ch
 
 ## Religious Composition
 
-- **Orthodox Christianity**: 85% of the population
-- **Islam**: 12% of the population
-- **Other religions**: 3% (including Catholicism, Protestantism, and traditional beliefs)
+According to the 2007 national census, the most recent available:
+
+- **Ethiopian Orthodox Tewahedo Christianity**: about 95.6% of the population
+- **Islam**: about 4.0%
+- **Catholic and Protestant Christianity**: under 1% combined
 
 ## Orthodox Christianity
 

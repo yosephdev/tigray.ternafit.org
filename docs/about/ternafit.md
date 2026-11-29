@@ -1,211 +1,61 @@
 ---
 title: "Ternafit — About"
-description: "About Ternafit, a Swedish-based tech nonprofit building digital platforms and training programs for Tigrayan communities."
+description: "About Ternafit, the Swedish nonprofit in Katrineholm that builds and maintains the Tigray Knowledge Base."
 ---
 
 # Ternafit
 
-Ternafit is a Swedish-based tech nonprofit building the digital platforms, websites, and training programs that empower Tigrayan communities and local organisations worldwide.
+**Ternafit** is a Swedish nonprofit founded in **2024** to strengthen the digital capacity of Tigrayan communities and organisations. It builds products, partner websites, knowledge systems, and training materials. The Tigray Knowledge Base is one of its platforms.
 
-## Organization Overview
+## Organisation
 
-### Legal Status
+| | |
+|---|---|
+| **Legal form** | Nonprofit association registered in Sweden |
+| **Organisation number** | 802548-9231 |
+| **Based in** | Katrineholm, Sweden |
+| **Founded** | 2024 |
+| **Operating model** | Volunteer-led, with formal nonprofit governance |
+| **Website** | [ternafit.org](https://ternafit.org) |
 
-- **Founded**: 2022
-- **Registration**: Registered as a non-profit organization in Sweden
-- **Headquarters**: Stockholm, Sweden
-- **Operational Focus**: Tigray region and global Tigrayan diaspora
+Ternafit is not a field-implementation or humanitarian agency, and it does not claim the results of partner organisations as its own. Its contribution is digital: strategy, design, engineering, publishing, documentation, training support, and maintenance.
 
-### Vision
+## Leadership and governance
 
-A world where Tigray's 3,000-year history, culture, and contemporary realities are accurately documented, preserved, and accessible to all.
+- **Founder and Executive Director:** Yoseph Berhane Gebremedhin leads day-to-day work, including product development, partner websites, digital strategy, publishing, and the editorial work on this knowledge base.
+- **Board:** Mebrat Gebru and Julian Bergman serve as board members, providing formal governance and oversight.
 
-### Core Values
+Questions about governance or organisational records can be sent to [info@ternafit.org](mailto:info@ternafit.org).
 
-- **Accuracy**: Commitment to evidence-based, verified information
-- **Dignity**: Respect for all people, especially those affected by conflict
-- **Transparency**: Open and accountable in all our operations
-- **Collaboration**: Working with communities, institutions, and experts
-- **Resilience**: Honoring the strength and perseverance of the Tigrayan people
+## Working principles
 
-## History
+1. **Community priorities** before technical novelty.
+2. **Maintainable systems** before one-off launches.
+3. **Attribution** before impressive-looking statistics.
+4. **Useful documentation** before dependence on one person.
 
-### Founding (2022)
+The same principles apply to this knowledge base: we do not publish anonymous testimonials, invented stories, or unattributed figures, and we separate what is verified from what is uncertain.
 
-Ternafit was established in response to the devastating 2020-2022 war in Tigray. The founders recognized the urgent need to:
-- Document evidence of war crimes and human rights violations
-- Preserve cultural heritage at risk of destruction
-- Provide accurate information to the international community
-- Support Tigrayan communities during and after the crisis
+## The Tigray Knowledge Base
 
-### Early Work (2022-2024)
+The knowledge base is an open, free reference about Tigray's land, people, history, culture, the 2020–2022 war, and current affairs. It is designed for students, teachers, researchers, journalists, and Tigrayan communities at home and in the diaspora. See [Mission & Methodology](mission.md) for how content is researched and reviewed.
 
-- Initial documentation of war-affected areas
-- Collection of testimonies from survivors
-- Establishment of digital archive infrastructure
-- Partnership building with international organizations
+## Funding
 
-### Expansion (2024-2026)
+Ternafit is funded by individual donations and has no paid staff. It is independent of any government or political party. See [Support Us](../support.md).
 
-- Launch of the Tigray Knowledge Base platform
-- Expansion of historical documentation projects
-- Development of educational resources
-- Growth of volunteer and contributor network
+## Contact
 
-## Leadership
+- **Email:** [info@ternafit.org](mailto:info@ternafit.org)
+- **Address:** Ternafit, Jungfrugatan 1F, 641 31 Katrineholm, Sweden
+- **X (Twitter):** [@infoternafit](https://x.com/infoternafit)
 
-### Current Leadership
+## Related
 
-- **Executive Director & Developer**: Strategic leadership, oversight, and technical development
-
-### Building Our Team
-
-As the organization grows, we are developing:
-- **Research Director**: Leads documentation and research initiatives
-- **Technical Director**: Manages digital infrastructure and platforms  
-- **Communications Director**: Oversees outreach and public engagement
-- **Program Director**: Coordinates projects and partnerships
-
-## Programs and Initiatives
-
-### Tigray Knowledge Base
-
-Our flagship digital platform providing comprehensive documentation of:
-- Tigray's 3,000-year history and civilization
-- The 2020-2022 war and its aftermath
-- Cultural heritage and traditions
-- Current affairs and humanitarian situation
-- Resources for researchers and the public
-
-### Documentation Projects
-
-- **War Documentation**: Evidence-based documentation of conflict and atrocities
-- **Cultural Heritage**: Recording and preserving traditional practices, languages, and sites
-- **Oral History**: Collecting testimonies and personal narratives
-- **Digital Archive**: Creating permanent digital records of at-risk materials
-
-### Educational Initiatives
-
-- **Research Support**: Providing resources for scholars and students
-- **Public Education**: Making complex information accessible to general audiences
-- **School Programs**: Developing educational materials for schools
-- **Training**: Building capacity among local researchers and documenters
-
-### Advocacy and Awareness
-
-- **Human Rights Advocacy**: Supporting documentation of violations
-- **Humanitarian Response**: Raising awareness about ongoing needs
-- **Cultural Preservation**: Advocating for protection of heritage sites
-- **International Engagement**: Engaging with policymakers and international organizations
-
-## Partners and Collaborators
-
-### Data Sources and References
-
-Our documentation draws from verified sources including:
-- United Nations agencies (OCHA, WHO, UNHCR)
-- Human rights organizations (Amnesty International, Human Rights Watch)
-- Cultural heritage organizations (UNESCO, ICOMOS)
-- Academic institutions and research centers
-
-### Seeking Partners and Collaborators
-
-We are building partnerships with:
-- Academic institutions and research centers
-- International NGOs and humanitarian organizations
-- Cultural heritage organizations
-- Tigrayan community organizations worldwide
-- Media organizations and journalists
-
-## Funding and Sustainability
-
-### Seeking Funding
-
-We are actively seeking:
-- **Individual Donations**: Support from individuals worldwide through our Stripe donation platform
-- **Institutional Grants**: Funding from foundations and institutions
-- **Corporate Partnerships**: Responsible corporate partnerships
-- **Government Support**: Where appropriate and in line with our mission
-
-### Financial Management Commitment
-
-- Transparent financial reporting
-- Regular independent audits as we grow
-- Efficient allocation of resources
-- Long-term sustainability planning
-- Clear documentation of funding sources and expenditures
-
-## Impact and Achievements
-
-### Current Status
-
-- **Growing Audience**: Visitors from around the world using the knowledge base
-- **Building Community**: Growing network of contributors and supporters
-- **International Reach**: Users accessing from multiple countries
-- **Content Development**: Comprehensive documentation of Tigray's history and current situation
-
-### Qualitative Impact
-
-- Preservation of at-risk cultural heritage
-- Support for justice and accountability efforts
-- Education of global audiences about Tigray
-- Empowerment of Tigrayan voices
-- Support for reconciliation and reconstruction
-
-## Future Plans
-
-### Short-term (2026-2027)
-
-- Expand documentation coverage of underserved areas
-- Improve platform accessibility and user experience
-- Strengthen partnerships with academic institutions
-- Develop mobile applications for field use
-
-### Medium-term (2027-2029)
-
-- Establish regional documentation centers
-- Create comprehensive educational resources
-- Expand language accessibility
-- Develop training programs for local researchers
-
-### Long-term (2029-2032)
-
-- Establish a permanent research institute
-- Create comprehensive digital archive
-- Build sustainable funding models
-- Expand scope to related regions and topics
-
-## How to Get Involved
-
-### Donate
-
-Support our work through financial contributions at <https://ternafit.org/donate>
-
-### Volunteer
-
-Join our global network of contributors and volunteers
-
-### Partner
-
-Explore partnership opportunities for your organization
-
-### Share
-
-Help us reach wider audiences by sharing our work
-
-## Contact Information
-
-- **Email**: <contact@ternafit.org>
-- **Website**: <https://ternafit.org>
-- **Address**: Ternafit, Katrineholm, Sweden
-- **Social Media**: @infoternafit (Twitter/X)
-
-## Related Content
-
-- [Mission & Methodology](mission.md) — Our approach and standards
-- [Contributors](contributors.md) — Meet our team
-- [Contact](contact.md) — Get in touch
-- [Support Us](../support.md) — How to support our work
+- [Mission & Methodology](mission.md)
+- [Contributors](contributors.md)
+- [Contact](contact.md)
+- [Support Us](../support.md)
 
 ---
-*Last updated: July 10, 2026*
+*Last updated: 29 November 2026*

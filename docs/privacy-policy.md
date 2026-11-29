@@ -1,290 +1,80 @@
-# Privacy Policy 🔒
-
-**Effective Date**: January 29, 2026  
-**Last Updated**: January 13, 2026
-
+---
+title: "Privacy Policy"
+description: "How the Tigray Knowledge Base handles personal data: what is collected, why, and your rights under the GDPR."
 ---
 
-## Introduction
+# Privacy Policy
 
-Ternafit NGO ("we," "us," or "our") operates the Tigray Knowledge Base website at https://tigray.ternafit.org (the "Service"). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.
+**Last updated:** 29 November 2026
 
-**Your privacy is important to us.** We are committed to protecting your personal information and your right to privacy.
+This policy explains how personal data is handled when you use the Tigray Knowledge Base at <https://tigray.ternafit.org> (the "site").
 
----
+## Who is responsible
 
-## Information We Collect
+The data controller is **Ternafit**, a nonprofit association registered in Sweden (organisation number 802548-9231), Jungfrugatan 1F, 641 31 Katrineholm, Sweden. Email: [info@ternafit.org](mailto:info@ternafit.org).
 
-### Automatically Collected Information
+## The short version
 
-When you visit our Service, we automatically collect certain information about your device, including:
+- You can read the whole site **without an account** and without giving us any personal data.
+- We **do not run analytics or advertising trackers** on the site, and we do not sell or share personal data for marketing.
+- If you **email us** or **donate**, we process the data needed to reply or to handle your donation.
 
-- **Browser Type**: Information about your web browser
-- **IP Address**: Your Internet Protocol address (anonymized)
-- **Time Zone**: Your device's time zone setting
-- **Device Information**: Screen resolution, device type
-- **Referring URLs**: How you arrived at our website
-- **Pages Viewed**: Which pages you visit and when
-- **Geographic Location**: General location (country/city level only)
+## What data is processed, and why
 
-**Purpose**: This data helps us understand how our Service is being used and improve user experience.
+### When you visit the site
 
-**Technology Used**: Google Analytics with IP anonymization enabled
+The site is a static website. Our hosting provider (Cloudflare) processes technical data such as your IP address, browser type, and the pages requested, so that pages can be delivered and protected against abuse. This is based on our legitimate interest in running a secure website. We do not use this data to identify individual visitors.
 
-### Information You Provide
+Some pages load content from third-party services, which receive your IP address when they do:
 
-We collect information that you voluntarily provide when you:
+| Service | Used for |
+|---|---|
+| Google Fonts | Typefaces on the homepage |
+| unpkg.com and jsDelivr | Open-source map and chart libraries |
+| OpenStreetMap | Map tiles on the [Interactive Maps](land/interactive-maps.md) page |
+| Stripe | The Stripe Climate badge on the [Support](support.md) page |
 
-- **Newsletter Signup**: Email address
-- **Donations**: Name, email, billing address, payment information (processed by third-party payment processors)
-- **Contact Forms**: Name, email, message content
-- **Content Contributions**: Name, email, GitHub username (optional)
+### When you contact us
 
-### Cookies and Tracking Technologies
+If you email us, we process your name, email address, and the content of your message to reply. If you send a correction, testimony, photograph, or other material, we use it only as agreed with you. We ask for **explicit consent** before publishing anything that identifies a person.
 
-We use cookies and similar tracking technologies to:
+### When you donate
 
-- **Essential Cookies**: Remember your preferences (language, theme)
-- **Analytics Cookies**: Track website usage (Google Analytics)
-- **No Advertising Cookies**: We do not use advertising or marketing cookies
+Donations are processed by **Stripe**. Stripe collects your payment details and contact information under its own [privacy policy](https://stripe.com/privacy). Ternafit receives your name, email address, the amount, and the date, but never your full card details. We keep donation records as required by Swedish bookkeeping law (currently seven years).
 
-You can control cookies through your browser settings.
+## Cookies and local storage
 
-[Manage Cookie Preferences](#__consent){ .md-button .md-button--primary }
+The site does not set advertising or analytics cookies. Your browser may store a small preference, such as light or dark mode, on your own device. See the [Cookie Policy](cookie-policy.md).
 
----
+## Retention
 
-## How We Use Your Information
+- **Emails:** kept as long as needed to handle your enquiry, and deleted when no longer needed.
+- **Donation records:** kept for the period required by law.
+- **Contributed material:** kept for as long as it is published or as agreed with you. You can ask us to remove it.
 
-We use the information we collect to:
+## Your rights
 
-### Service Delivery
-- Provide, maintain, and improve our Service
-- Process donations and send tax receipts
-- Send newsletters and updates (if subscribed)
-- Respond to inquiries and support requests
+Under the EU General Data Protection Regulation (GDPR), you have the right to:
 
-### Analytics and Improvement
-- Understand how users interact with our content
-- Identify popular content and improve navigation
-- Monitor website performance and fix technical issues
-- Generate anonymous usage statistics
+- **access** the personal data we hold about you;
+- **correct** inaccurate data;
+- **erase** your data, where there is no legal reason to keep it;
+- **restrict** or **object to** processing;
+- **receive your data** in a portable format;
+- **withdraw consent** at any time, where processing is based on consent.
 
-### Legal Compliance
-- Comply with legal obligations
-- Protect our rights and prevent fraud
-- Enforce our Terms of Service
+To use any of these rights, email [info@ternafit.org](mailto:info@ternafit.org). We will reply within one month.
 
-**We NEVER**:
-- ❌ Sell your personal information
-- ❌ Share data with advertisers
-- ❌ Use data for marketing purposes (except newsletter with consent)
-- ❌ Track you across other websites
+You can also complain to the Swedish Authority for Privacy Protection, [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/), or to the data protection authority in your own country.
 
----
+## Protecting sensitive information
 
-## Data Sharing and Disclosure
+Because this site documents war and human-rights violations, we take particular care with information that could put people at risk. We do not publish the identities of survivors or witnesses without their informed consent, and we remove identifying details where publication could cause harm.
 
-### Third-Party Service Providers
+## Changes to this policy
 
-We share information with trusted third parties who assist us in operating our Service:
+If we change how we handle personal data, we will update this page and the date at the top.
 
-| Service Provider | Purpose | Data Shared | Privacy Policy |
-|-----------------|---------|-------------|----------------|
-| **Netlify** | Website hosting | Usage logs, IP addresses | [Netlify Privacy](https://www.netlify.com/privacy/) |
-| **Google Analytics** | Usage analytics | Anonymized IP, browsing behavior | [Google Privacy](https://policies.google.com/privacy) |
-| **Stripe/PayPal** | Payment processing | Name, email, payment details | [Stripe](https://stripe.com/privacy) / [PayPal](https://www.paypal.com/privacy) |
-| **Mailchimp** | Email newsletters | Email address, name | [Mailchimp Privacy](https://mailchimp.com/legal/privacy/) |
+## Contact
 
-All third parties are contractually obligated to protect your data.
-
-### Legal Requirements
-
-We may disclose your information if required by law or in response to:
-
-- Court orders or legal processes
-- Government requests
-- Protection of our rights and safety
-- Prevention of fraud or security threats
-
----
-
-## Data Retention
-
-We retain your information only as long as necessary:
-
-- **Newsletter Subscriptions**: Until you unsubscribe
-- **Donation Records**: 7 years (tax compliance)
-- **Analytics Data**: 26 months (Google Analytics retention)
-- **Contact Form Messages**: 2 years
-- **Website Logs**: 90 days
-
----
-
-## Your Privacy Rights
-
-Depending on your location, you may have the following rights:
-
-### GDPR Rights (EU Residents)
-
-- **Right to Access**: Request copies of your personal data
-- **Right to Rectification**: Correct inaccurate or incomplete data
-- **Right to Erasure**: Request deletion of your data ("right to be forgotten")
-- **Right to Restrict Processing**: Limit how we use your data
-- **Right to Data Portability**: Receive your data in a transferable format
-- **Right to Object**: Object to processing of your data
-- **Right to Withdraw Consent**: Withdraw consent at any time
-
-### CCPA Rights (California Residents)
-
-- Right to know what personal information is collected
-- Right to know if personal information is sold or disclosed
-- Right to opt-out of data sales (we don't sell data)
-- Right to non-discrimination for exercising rights
-
-### How to Exercise Your Rights
-
-**Email us at**: privacy@ternafit.org
-
-**Include**:
-- Your full name
-- Email address
-- Specific request (access, deletion, correction, etc.)
-- Proof of identity (if required)
-
-**Response Time**: Within 30 days
-
----
-
-## Security Measures
-
-We implement appropriate technical and organizational measures to protect your data:
-
-### Technical Safeguards
-- 🔒 **SSL/TLS Encryption**: All data transmitted is encrypted
-- 🛡️ **Secure Hosting**: Data centers with ISO 27001 certification
-- 🔐 **Access Controls**: Limited access to personal data
-- 💾 **Regular Backups**: Encrypted backups stored securely
-- 🚨 **Security Monitoring**: 24/7 monitoring for threats
-
-### Organizational Safeguards
-- Employee training on data protection
-- Regular security audits and assessments
-- Incident response procedures
-- Privacy by design principles
-
-**Note**: No method of transmission over the Internet is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.
-
----
-
-## Children's Privacy
-
-Our Service is **not directed to children under 13** (or 16 in the EU). We do not knowingly collect personal information from children.
-
-**If you are a parent/guardian** and believe your child has provided us with personal information, please contact us immediately at privacy@ternafit.org.
-
----
-
-## International Data Transfers
-
-Our Service is hosted globally and may involve data transfers to countries outside your own:
-
-- **EU to US**: We use Standard Contractual Clauses (SCCs) for GDPR compliance
-- **Data Protection**: All transfers comply with applicable data protection laws
-- **Safeguards**: Appropriate safeguards in place for international transfers
-
----
-
-## Third-Party Websites
-
-Our Service contains links to third-party websites. We are **not responsible** for the privacy practices of these external sites.
-
-**We recommend**: Review privacy policies of any external websites you visit.
-
----
-
-## Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last Updated" date.
-
-**Material Changes**: We will notify you via email (if subscribed) or prominent website notice.
-
-**Your Continued Use**: Constitutes acceptance of any changes after they take effect.
-
----
-
-## Data Protection Officer
-
-**Contact our Data Protection Officer**:
-
-**Email**: dpo@ternafit.org  
-**Address**: Ternafit NGO, Jungfrugatan 1F, 641 31 Katrineholm, Sweden  
-**Phone**: +46 (7)0 356 6108
-
----
-
-## Supervisory Authority
-
-If you are in the EU, you have the right to lodge a complaint with your local data protection authority:
-
-**Sweden**: [Integritetsskyddsmyndigheten (IMY)](https://www.imy.se/)  
-**UK**: [Information Commissioner's Office (ICO)](https://ico.org.uk/)  
-**EU**: [Find your local authority](https://edpb.europa.eu/about-edpb/about-edpb/members_en)
-
----
-
-## Contact Us
-
-For privacy-related questions or concerns:
-
-<div class="grid cards" markdown>
-
-- **📧 Email**
-  
-    ---
-    
-    privacy@ternafit.org
-    
-    Response: Within 48 hours
-
-- **📞 Phone**
-  
-    ---
-    
-    +46 (7)0 356 6108
-    
-    Mon-Fri, 9:00-17:00 CET
-
-- **✉️ Mail**
-  
-    ---
-    
-    Ternafit NGO  
-    Attn: Privacy Officer  
-    Jungfrugatan 1F  
-    641 31 Katrineholm, Sweden
-
-- **💬 GitHub**
-  
-    ---
-    
-    For technical privacy questions
-    
-    [Open Issue →](https://github.com/yosephdev/tigray.ternafit.org/issues)
-
-</div>
-
----
-
-## Acknowledgments
-
-This Privacy Policy complies with:
-
-- ✅ **GDPR** (General Data Protection Regulation - EU)
-- ✅ **CCPA** (California Consumer Privacy Act - USA)
-- ✅ **PIPEDA** (Personal Information Protection - Canada)
-- ✅ **Swedish Data Protection Act**
-
----
-
-**Related Documents**: [Terms of Service](terms-of-service.md) | [Cookie Policy](#__consent) | [FAQ](about/faq.md) | [Contact](about/contact.md)
+Ternafit, Jungfrugatan 1F, 641 31 Katrineholm, Sweden · [info@ternafit.org](mailto:info@ternafit.org)

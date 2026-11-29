@@ -46,10 +46,7 @@ The Tigray War precipitated a complete societal collapse and humanitarian catast
 ### Infrastructure Destruction
 
 #### Health Facility Status (March 2021)
-- **Total Health Centers**: 260+ facilities in Tigray region
-- **Fully Functional**: Only 31 facilities (12%) operating normally
-- **Partially Functional**: 55 facilities with limited services
-- **Non-Functional**: 174+ facilities completely out of service
+- **MSF survey**: Of 106 health facilities MSF visited between December 2020 and March 2021, nearly 70% had been looted, more than 30% damaged, and only 13% were functioning normally (*MSF, 15 March 2021*)
 - **Destruction Method**: Looting, vandalism, and deliberate targeting
 
 #### Medical Equipment and Supplies
@@ -61,8 +58,8 @@ The Tigray War precipitated a complete societal collapse and humanitarian catast
 ### Impact on Public Health
 
 #### Vaccination Programs
-- **Pre-War Coverage**: Over 90% childhood vaccination rates
-- **War Period**: Vaccination rates dropped below 10%
+- **Pre-War**: Tigray's community health system had achieved comparatively high childhood vaccination coverage
+- **War Period**: Routine vaccination largely collapsed under the conflict and siege
 - **Disease Outbreaks**: Increased risk of preventable diseases
 - **Maternal Health**: Prenatal and postnatal care severely limited
 
@@ -121,8 +118,8 @@ The Tigray War precipitated a complete societal collapse and humanitarian catast
 ### Infrastructure Damage
 
 #### School Destruction Statistics
-- **Total Schools**: Over 6,000 educational facilities in Tigray
-- **Damaged Schools**: 88% of school infrastructure damaged or destroyed
+- **Scale**: Large numbers of schools across Tigray were damaged, looted, or occupied by armed forces
+- **Closure**: Schools stayed largely closed for about two years
 - **Complete Destruction**: Many schools completely razed
 - **Military Use**: Schools used as military barracks and detention centers
 
@@ -256,9 +253,9 @@ The Tigray War precipitated a complete societal collapse and humanitarian catast
     
     **Displaced**: 2.5+ million internally, 60,000+ refugees
     
-    **Health Facilities**: 88% damaged or non-functional
+    **Health Facilities**: Only 13% of facilities surveyed by MSF functioning normally (March 2021)
     
-    **Students Affected**: 2.4 million children out of school
+    **Students Affected**: More than a million children out of school (UNICEF)
     
     **Recovery Timeline**: Estimated 10+ years for full recovery
 

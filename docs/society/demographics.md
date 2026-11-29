@@ -1,80 +1,75 @@
 ---
 title: "Demographics — People & Society"
-description: "Population statistics, ethnic composition, age distribution, and urban vs. rural populations in Tigray as of July 2026."
+description: "Tigray's population: what the 2007 census shows, why current figures are uncertain, ethnic and religious composition, towns, and the demographic impact of war and displacement."
+tags:
+  - society
+  - data
 ---
 
 # Demographics
 
-This page provides comprehensive demographic data for Tigray, including population statistics, ethnic composition, age distribution, and urbanization patterns as of July 2026.
+!!! warning "Why there is no reliable current population figure"
+    Ethiopia's last national census was held in **2007**. The planned 2017 census was postponed, and no census has been held since. Population figures for Tigray after 2007 are **projections**, and none of them accounts properly for the deaths, displacement, and migration caused by the 2020–2022 war and the 2026 conflict. Treat any precise current figure — including figures quoted by governments or parties — with caution.
 
-## Quick Facts (July 2026)
+## What the 2007 census shows
 
-- **Total Population:** 7.42 million (2026 estimate)
-- **Population Density:** 93 / km² (increased from 89 in 2024)
-- **Urban Population:** 24.0% (up from 22.4% in 2024)
-- **Growth Rate:** +2.3% (2025-2026 stabilization phase)
-- **Major Urban Centers:** Mekelle (545,000), Adigrat, Axum, Shire
-- **Median Age:** 19.2 years
-- **Life Expectancy:** 62 years (down from 67 in 2019 due to war impact)
+The 2007 Population and Housing Census, carried out by the Central Statistical Agency (now the Ethiopian Statistics Service), is the most recent full count.
 
-## Population Trends (2020-2026)
+| Indicator (2007 census) | Tigray |
+|---|---|
+| Total population | about **4.3 million** (4,316,988) |
+| Urban population | about **19.5%** |
+| Mekelle city | about 215,900 |
+| Ethnic Tigrayans | about **96.5%** |
+| Ethiopian Orthodox Christians | about **95.6%** |
+| Muslims | about **4%** |
+| Catholic and Protestant | under 1% combined |
 
-The Tigray region experienced significant demographic changes due to the 2020-2022 war:
+## Population today: estimates
 
-| Year | Total Population | Growth Rate | Urban % | Notes |
-|------|------------------|------------|---------|-------|
-| 2020 | 7.8 million | -2.1% | 21.5% | Pre-war peak |
-| 2022 | 7.0 million | -10.3% | 20.8% | War-induced decline |
-| 2024 | 7.25 million | +2.1% | 23.1% | Recovery phase |
-| 2025 | 7.33 million | +2.2% | 23.5% | Stabilization |
-| 2026 | 7.42 million | +2.3% | 24.0% | Recovery continues |
+- Official projections by the statistics agency, based on the 2007 census, placed Tigray at **around 5.5–6 million** in the years before the war.
+- Regional authorities and humanitarian agencies have often used a figure of **about 6–7 million** since 2020.
+- Neither figure has been verified by a count. The true population today is unknown.
 
-## Ethnic Composition
+## People and languages
 
-- **Tigrinya:** 96% (majority population)
-- **Irob:** 2% (northeastern highlands)
-- **Kunama:** 1% (western lowlands)
-- **Other:** 1% (including small Muslim communities)
+- **Tigrayans** (Tigrinya speakers) make up the great majority of the population. See [The Tigrayan People](../culture/tigrayan-people.md).
+- The **Irob**, who speak Saho, live in the north-eastern highlands near the Eritrean border.
+- The **Kunama** live in the north-western lowlands.
+- Smaller numbers of **Amhara**, **Afar**, and other Ethiopians live mainly in towns and border areas.
 
-## Age Structure
+See [Language & Literature](../culture/language-literature.md).
 
-- **0-14 years:** 45% (youth bulge)
-- **15-64 years:** 52% (working age)
-- **65+ years:** 3% (elderly population)
+## Religion
 
-## Urbanization Trends
+Tigray is one of the most strongly Orthodox Christian regions of Ethiopia, with a historic Muslim minority centred on places such as [Negash](../culture/architecture-heritage.md#islamic-heritage-negash), and small Catholic communities, especially around Adigrat and in the Irob area. See [Faith & Religion](../culture/faith-religion.md).
 
-The region is experiencing gradual urbanization as displaced populations settle in urban centers:
+## Towns and rural life
 
-- **Urban Growth:** 2.5% annual increase (2024-2026)
-- **Major Cities:** Mekelle, Adigrat, Axum, Shire, Adwa
-- **Rural-Urban Migration:** Increased due to war displacement and economic factors
+Most Tigrayans live in rural villages and farm. The main towns are **Mekelle** (the regional capital and by far the largest city), **Adigrat**, **Shire (Inda Selassie)**, **Aksum**, **Adwa**, **Alamata**, **Maychew**, **Wukro**, and **Humera**. Towns grew quickly in the 2000s and 2010s. Since 2020, many have also absorbed large numbers of displaced people.
 
-## Impact of War on Demographics
+## A young population
 
-The 2020-2022 conflict had severe demographic consequences:
+Like the rest of Ethiopia, Tigray has a young population. Around **two in five** people were under 15 at the 2007 census. Youth unemployment has been a major concern since the war, especially among demobilised fighters.
 
-- **War-Related Deaths:** Estimated 300,000-500,000 casualties
-- **Displacement:** Peak of 2.7 million internally displaced (2022)
-- **Current IDPs:** 2.1 million still requiring aid (2025)
-- **Birth Rate Decline:** Temporary reduction during conflict period
-- **Family Separation:** Significant number of separated families
+## The demographic impact of war
 
-## Future Projections (2026-2030)
+The [2020–2022 war](../war/index.md) and its aftermath reshaped Tigray's population:
 
-| Year | Projected Population | Growth Rate | Urban % |
-|------|---------------------|------------|---------|
-| 2027 | 7.59 million | +2.3% | 24.9% |
-| 2028 | 7.77 million | +2.4% | 25.8% |
-| 2029 | 7.96 million | +2.4% | 26.7% |
-| 2030 | 8.15 million | +2.4% | 27.6% |
+- **Deaths:** there is no verified total. Researchers have estimated that hundreds of thousands of people died from violence, starvation, and lack of health care during the war, and some estimates exceed 500,000. These figures are contested. See [Datasets & Data](../resources/datasets.md#conflict-events).
+- **Displacement:** at the peak of the war, humanitarian agencies estimated that more than two million people in Tigray had been displaced. About **750,000** were still unable to return home in 2026 (*Mixed Migration Centre*), many of them from Western Tigray.
+- **Refugees:** more than 60,000 people fled to Sudan in 2020–2021.
+- **Western Tigray:** a campaign of ethnic cleansing was documented there by Human Rights Watch and Amnesty International (2022), forcing large numbers of Tigrayans out of the area.
+- **2026:** the [renewed conflict](../current-affairs/renewed-conflict-2026.md) caused new displacement.
 
-## Related Content
+## Where to find data
 
-- [People & Society Overview](index.md) — Section home
-- [Economy](economy.md) — Economic data and development indicators
-- [Health](health.md) — Health statistics and healthcare access
-- [Education](education.md) — Education system and literacy rates
+- [Ethiopian Statistics Service](https://www.statsethiopia.gov.et/) — census results and projections.
+- [IOM Displacement Tracking Matrix](https://dtm.iom.int/ethiopia) — displacement figures.
+- [Datasets & Data](../resources/datasets.md) — our guide to sources.
 
 ---
-*Last updated: July 10, 2026*
+
+**Related:** [People & Society](index.md) · [Economy](economy.md) · [Health](health.md) · [Education](education.md)
+
+*Last updated: 29 November 2026*

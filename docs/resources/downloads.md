@@ -7,7 +7,7 @@ tags:
 
 # Downloads
 
-Files published by the Tigray Knowledge Base are free to download and share for non-commercial research, teaching, and advocacy, with attribution. See our [Terms of Service](../terms-of-service.md) for details.
+Files published by the Tigray Knowledge Base are free to download and share with attribution, under the open licences set out in our [Terms of Service](../terms-of-service.md#intellectual-property-rights).
 
 ## Reports and briefs
 

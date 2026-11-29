@@ -60,7 +60,7 @@ The Algiers Agreement (2000) and the 2002 ruling of the Eritrea–Ethiopia Bound
 
 ## Regional government since 2023
 
-After the Pretoria Agreement, the elected regional government was replaced in March 2023 by the federally recognised **Tigray Interim Regional Administration (TIRA)**. See [Post-Conflict Politics](../war/post-conflict-politics.md) for how it has developed.
+After the Pretoria Agreement, the elected regional government was replaced in March 2023 by the federally recognised **Tigray Interim Regional Administration (TIRA)**, led first by Getachew Reda and, from April 2025, by Lt. Gen. Tadesse Werede. In May 2026, the TPLF replaced the interim administration in Mekelle, and in October 2026 federal and allied forces retook the city. See [Post-Conflict Politics](../war/post-conflict-politics.md).
 
 ---
 

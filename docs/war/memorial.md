@@ -914,7 +914,7 @@ function comingSoon(feature) {
   var msg = feature
     ? '\u201C' + feature + '\u201D is in development.'
     : 'This feature is in development.';
-  msg += '\n\nSign up for updates via the newsletter at the bottom of the homepage, or contribute to its development at tigray.ternafit.org/contribute/';
+  msg += '\n\nTo contribute to its development, visit tigray.ternafit.org/contribute/';
 
   /* Use a brief inline toast if the browser supports it cleanly */
   showToast(msg);

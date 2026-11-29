@@ -1,7 +1,11 @@
-# Terms of Service 📋
+---
+title: "Terms of Service"
+description: "Terms for using the Tigray Knowledge Base."
+---
 
-**Effective Date**: January 29, 2026  
-**Last Updated**: January 13, 2026
+# Terms of Service
+
+**Last updated**: 29 November 2026
 
 ---
 
@@ -9,7 +13,7 @@
 
 By accessing or using the Tigray Knowledge Base website at https://tigray.ternafit.org (the "Service"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the Service.
 
-**Legal Entity**: This Service is operated by Ternafit NGO, a registered non-governmental organization in Sweden (Organization Number: 802548-9231).
+**Legal Entity**: This Service is operated by Ternafit, a nonprofit association registered in Sweden (Organization Number: 802548-9231).
 
 ---
 
@@ -30,13 +34,11 @@ You may use the Service to:
 
 You may NOT:
 
-- ❌ Republish entire sections without permission
-- ❌ Use content for commercial purposes without license
 - ❌ Scrape or automatically download large amounts of content
-- ❌ Modify content and present it as original
+- ❌ Present our content as your own without attribution
 - ❌ Use the Service for illegal activities
 - ❌ Attempt to hack, disrupt, or damage the Service
-- ❌ Impersonate Ternafit NGO or its representatives
+- ❌ Impersonate Ternafit or its representatives
 - ❌ Post harmful, offensive, or misleading content
 
 ---
@@ -45,18 +47,15 @@ You may NOT:
 
 ### Our Content
 
-**Copyright**: © 2026 Ternafit NGO. All rights reserved.
-
-The content on this Service is protected by copyright and other intellectual property laws:
+**Copyright**: © 2026 Ternafit. Unless stated otherwise, content is shared under the open licences below.
 
 | Content Type | License | Usage Rights |
 |-------------|---------|--------------|
 | **Text Content** | CC BY-SA 4.0 | Free to share and adapt with attribution |
 | **Data & Statistics** | CC0 1.0 | Public domain dedication (where possible) |
-| **Original Images** | CC BY-NC 4.0 | Non-commercial use with attribution |
+| **Illustrations** | CC BY-NC 4.0 | Non-commercial use with attribution; AI-generated illustrations are labelled as such and are not documentary evidence |
 | **Third-Party Images** | Various | See individual image credits |
 | **Code & Software** | MIT License | Free to use, modify, distribute |
-| **Database Structure** | ODC-BY 1.0 | Free to use with attribution |
 
 ### Content Licensing
 
@@ -74,7 +73,7 @@ Under the following terms:
 
 ### Trademarks
 
-"Ternafit," the Ternafit logo, and "Tigray Knowledge Base" are trademarks of Ternafit NGO. You may not use these marks without prior written permission.
+"Ternafit," the Ternafit logo, and "Tigray Knowledge Base" are trademarks of Ternafit. You may not use these marks without prior written permission.
 
 ---
 
@@ -111,12 +110,12 @@ When citing content from the Tigray Knowledge Base:
 **General Format**:
 ```
 Author/Organization. "Article Title." Tigray Knowledge Base, 
-Ternafit NGO, Publication Date, URL. Accessed Date.
+Ternafit, Publication Date, URL. Accessed Date.
 ```
 
 **Example**:
 ```
-Ternafit NGO. "The Tigray War (2020-2022): Overview." 
+Ternafit. "The Tigray War (2020-2022): Overview." 
 Tigray Knowledge Base, 11 Sept. 2025, 
 https://tigray.ternafit.org/war/conflict-overview/. 
 Accessed 15 Sept. 2025.
@@ -172,7 +171,7 @@ To the fullest extent permitted by law:
 
 ### Excluded Liability
 
-Ternafit NGO shall NOT be liable for:
+Ternafit shall NOT be liable for:
 
 - **Indirect Damages**: Lost profits, business interruption, data loss
 - **Service Interruptions**: Downtime, technical errors, or outages
@@ -193,7 +192,7 @@ Some jurisdictions do not allow limitations on liability. In such cases, our lia
 
 ## Indemnification
 
-You agree to indemnify and hold harmless Ternafit NGO, its directors, employees, and contributors from any claims, damages, or expenses arising from:
+You agree to indemnify and hold harmless Ternafit, its directors, employees, and contributors from any claims, damages, or expenses arising from:
 
 - Your use of the Service
 - Your violation of these Terms
@@ -233,17 +232,9 @@ The Service contains links to third-party websites:
 All donations and payments are:
 
 - **Final**: Non-refundable except as required by law
-- **Currency**: Processed in SEK, USD, or EUR
-- **Receipts**: Provided for tax purposes
-- **Fees**: May be subject to payment processor fees
-
-### Recurring Donations
-
-For monthly subscriptions:
-
-- **Cancellation**: Cancel anytime via email
-- **Effective Date**: Cancellation effective next billing cycle
-- **No Refunds**: No refunds for partial months
+- **Processed by Stripe**: Stripe sends a payment receipt by email
+- **Tax status**: Whether a donation is tax-deductible depends on the rules in your country; contact us before donating if you need a tax receipt
+- **Fees**: Payment processor fees may apply
 
 [Donation FAQ →](support.md)
 
@@ -323,7 +314,7 @@ These Terms are governed by:
 ### Dispute Resolution
 
 #### Step 1: Informal Resolution
-Contact us to resolve disputes informally: legal@ternafit.org
+Contact us to resolve disputes informally: info@ternafit.org
 
 #### Step 2: Mediation
 If unresolved, parties agree to mediate in good faith
@@ -340,7 +331,7 @@ We are committed to making our Service accessible to all users:
 
 - **WCAG 2.1**: Striving for Level AA compliance
 - **Assistive Technology**: Compatible with screen readers
-- **Feedback**: Report accessibility issues to accessibility@ternafit.org
+- **Feedback**: Report accessibility issues to info@ternafit.org
 
 [Accessibility Statement →](accessibility.md)
 
@@ -357,50 +348,13 @@ If any provision of these Terms is found to be unenforceable:
 
 ## Entire Agreement
 
-These Terms, together with our Privacy Policy, constitute the entire agreement between you and Ternafit NGO regarding the Service.
+These Terms, together with our Privacy Policy, constitute the entire agreement between you and Ternafit regarding the Service.
 
 ---
 
 ## Contact Us
 
-Questions about these Terms?
-
-<div class="grid cards" markdown>
-
-- **📧 Email**
-  
-    ---
-    
-    legal@ternafit.org
-    
-    Response: Within 5 business days
-
-- **📞 Phone**
-  
-    ---
-    
-    +46 (7)0 356 6108
-    
-    Mon-Fri, 9:00-17:00 CET
-
-- **✉️ Mail**
-  
-    ---
-    
-    Ternafit NGO  
-    Legal Department  
-    Jungfrugatan 1F  
-    641 31 Katrineholm, Sweden
-
-- **💬 GitHub**
-  
-    ---
-    
-    For technical questions
-    
-    [Open Issue →](https://github.com/yosephdev/tigray.ternafit.org/issues)
-
-</div>
+Questions about these Terms? Email [info@ternafit.org](mailto:info@ternafit.org) or write to Ternafit, Jungfrugatan 1F, 641 31 Katrineholm, Sweden.
 
 ---
 
@@ -410,4 +364,4 @@ Questions about these Terms?
 
 ---
 
-**Related Documents**: [Privacy Policy](privacy-policy.md) | [FAQ](about/faq.md) | [Content Licenses](https://github.com/yosephdev/tigray.ternafit.org/blob/main/LICENSE) | [Contact](about/contact.md)
+**Related Documents**: [Privacy Policy](privacy-policy.md) | [FAQ](about/faq.md) | [Contact](about/contact.md)

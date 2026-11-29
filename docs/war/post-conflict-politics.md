@@ -47,27 +47,31 @@ Major issues remained unresolved:
 
 ## The TPLF divided (2024–2025)
 
-Tensions grew inside the TPLF over relations with the federal government, the interim administration, and the party's legal status.
+After Pretoria, the TPLF split into two camps: a group around party chairman **Debretsion Gebremichael**, and a group around deputy chairman and interim president **Getachew Reda**, which was more open to working with the federal government.
 
-- The TPLF's registration as a political party had been cancelled in 2021. In 2024, the National Election Board of Ethiopia (NEBE) offered a route to re-registration under new rules, but the party leadership rejected the terms.
-- In **August 2024**, a faction led by party chairman **Debretsion Gebremichael** held a party congress. NEBE did not recognise the congress, and a group around Getachew Reda boycotted it. The two factions then competed for control of party and regional institutions.
-- In **March 2025**, the Debretsion-aligned faction, backed by senior military commanders, took control of key offices in Mekelle and other towns. Getachew Reda left Mekelle. The federal government then appointed **Lieutenant General Tadesse Werede**, a senior commander of the Tigrayan forces, as president of the interim administration in April 2025.
-- In **May 2025**, NEBE formally revoked the TPLF's registration. Getachew Reda took a federal government post and launched a new political party.
-- Some Tigrayan fighters who opposed the TPLF leadership regrouped as an armed force aligned with the federal government. In 2026 they fought alongside the ENDF as the **Tigray Peace Forces (TPF)**.
+- In **July 2024**, the TPLF itself warned that the party faced a "severe test" that had brought it close to disintegration.
+- In **August 2024**, the National Election Board of Ethiopia (NEBE) rejected the TPLF's request to restore its pre-war legal status as a party, and warned it not to hold a congress without the board's approval. The Debretsion-led leadership went ahead with its **14th congress** in Mekelle from 13 August. Getachew Reda and other central-committee members boycotted it and called it illegal.
+- In **November 2024**, Getachew accused the Debretsion faction of plotting a coup against the interim administration.
+- In **March 2025**, the Debretsion faction, backed by senior commanders, took control of key offices in Mekelle and other towns. Getachew Reda left for Addis Ababa. In April 2025, the federal government appointed **Lieutenant General Tadesse Werede**, a former commander-in-chief of the Tigray Defence Forces, to lead the interim administration, and Getachew became the prime minister's adviser on East African affairs.
+- In **May 2025**, NEBE revoked the TPLF's registration as a political party.
+- Getachew Reda went on to found a new party, **Simret**. Armed Tigrayan groups opposed to the TPLF leadership, most prominently the **Tigray Peace Forces (TPF)**, became active along the Tigray–Afar border. The TPLF accused the federal government of funding them. In 2026, the TPF fought alongside the federal army.
 
 ## Regional tensions: Ethiopia and Eritrea
 
 From late 2023, relations between Ethiopia and Eritrea worsened, driven largely by the Ethiopian government's stated ambition to gain **sovereign access to the Red Sea**, which Eritrea regards as a red line. Analysts warned of a realignment in which Eritrea, the federal government's ally in 2020–2022, would draw closer to Tigrayan leaders it had once fought. By 2026, the International Crisis Group described Eritrea as "quietly aligned" with its former enemy in Tigray.
 
-## The road to renewed war (2026)
+## The road to renewed war (2025–2026)
 
-The pressures on the peace grew through the first half of 2026:
+Pressure on the peace grew steadily:
 
-- Government **drone strikes** in Tigray were reported from **January 2026**.
-- Reports emerged of **forced military conscription**, including of minors, in Tigray in mid-2026.
-- Fighting between the ENDF and Tigrayan forces resumed on **1 August 2026**.
-- On **21 September 2026**, the TPLF joined the Amhara Fano National Movement, the Oromo Liberation Army, and other groups in an alliance aimed at overthrowing the federal government. The offensive began on 23 September.
-- Federal and allied forces, including the TPF, retook **Mekelle** on **3–4 October 2026**. Ethiopia and Eritrea cut diplomatic ties on 1 October.
+- **November 2025** — The Afar regional government accused TPLF forces of crossing the border and occupying villages in Megale woreda. The TPLF denied it and blamed the TPF. The TPLF also accused federal forces of a drone strike in Raya Azebo.
+- **January 2026** — Clashes broke out in **Tselemti**, an area disputed between Tigray and Amhara, between Tigrayan forces and federal forces supported by Amhara militias. Ethiopian Airlines suspended flights to Tigray. Government drone strikes in Tigray were also reported.
+- **May 2026** — The TPLF replaced the federally backed interim administration in Mekelle, which the federal government saw as a direct challenge.
+- **June 2026** — The TPLF proposed a regional law that would allow compulsory military service and harsh penalties for dissent. In the following weeks, Tigrayan civic groups and the Ethiopian Human Rights Commission raised alarm over forced conscription, including of minors.
+- **31 July – 1 August 2026** — Fighting near the Sudanese border marked the return of open clashes between Tigrayan and federal forces.
+- **21–23 September 2026** — The TPLF joined the Amhara Fano National Movement, the Oromo Liberation Army, and other groups in an alliance aimed at overthrowing the federal government, and launched an offensive.
+- **1 October 2026** — Ethiopia and Eritrea cut diplomatic ties.
+- **3–4 October 2026** — Federal and allied forces, including the TPF, retook **Mekelle**.
 
 For the full, sourced account, see **[Renewed Conflict (2026)](../current-affairs/renewed-conflict-2026.md)**.
 
@@ -84,6 +88,14 @@ For the full, sourced account, see **[Renewed Conflict (2026)](../current-affair
 - Can the Pretoria framework be revived, or will a new negotiation be needed?
 - Will Western Tigray and other contested areas ever be resolved through a constitutional process?
 - Will the Ethiopia–Eritrea confrontation become an inter-state war?
+
+## Sources
+
+- Wikipedia, ["Tigray People's Liberation Front"](https://en.wikipedia.org/wiki/Tigray_People%27s_Liberation_Front) — summary of 2024–2026 events with links to original reporting, including *The Guardian* on the March 2025 takeover in Mekelle.
+- Global Centre for the Responsibility to Protect and partners, ["Ethiopia: Renewed Escalation Demands Urgent International Action"](https://reliefweb.int/report/ethiopia/ethiopia-renewed-escalation-demands-urgent-international-action-prevent-further-atrocities), September 2026.
+- Mixed Migration Centre, ["Renewed hostilities in northern Ethiopia"](https://reliefweb.int/report/ethiopia/renewed-hostilities-northern-ethiopia-mixed-migration-consequences), October 2026.
+- International Crisis Group, [Ethiopia reporting](https://www.crisisgroup.org/africa/horn-africa/ethiopia).
+- UN OHCHR, [International Commission of Human Rights Experts on Ethiopia](https://www.ohchr.org/en/hr-bodies/hrc/ichre-ethiopia/index).
 
 ---
 
