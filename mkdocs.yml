@@ -194,7 +194,9 @@ copyright: >
   <a href="/sitemap/">Site Map</a> •
   <a href="/privacy-policy/">Privacy</a> •
   <a href="/terms-of-service/">Terms</a> •
-  <a href="/support/">Support Us</a>
+  <a href="/support/">Support Us</a> •
+  <a href="https://justice.ternafit.org/">Fithi: justice for Tigray</a> •
+  <a href="https://hub.ternafit.org/">Support Hub</a>
 
 hooks:
   - hooks/redesign_homepage.py
