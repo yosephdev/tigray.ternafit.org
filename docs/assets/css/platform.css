@@ -21,3 +21,25 @@ html{scroll-behavior:smooth}body{font-family:"Manrope",system-ui,sans-serif}.md-
 .tkb-pin span{display:block;width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .tkb-pin--town span{background:#a7482e}
 .tkb-pin--site span{background:#386db5}
+
+/* Calmer reading: larger text, a steady line length, quieter chrome */
+.md-typeset{font-size:.9rem;line-height:1.75}
+.md-typeset>p,.md-typeset>ul,.md-typeset>ol:not(.tkb-timeline),.md-typeset>blockquote{max-width:68ch}
+.md-typeset>h1{font-size:clamp(2.2rem,3.6vw,3.2rem);max-width:20ch;line-height:1.05;letter-spacing:-.03em}
+.md-typeset h2{border-top:0;padding-top:0}
+.md-tabs__link{font-size:.76rem;font-weight:600;letter-spacing:0;text-transform:none}
+.md-typeset table:not([class]) th{letter-spacing:0;text-transform:none;font-size:.78rem}
+.md-typeset .grid.cards>ul>li:hover,.md-typeset .grid.cards>ol>li:hover,.md-typeset .grid.cards>*:hover{transform:none;box-shadow:none}
+
+/* History timeline */
+.md-typeset .tkb-timeline{--tkb-progress:1;position:relative;list-style:none;margin:2rem 0 3rem;padding:0 0 0 2rem}
+.md-typeset .tkb-timeline::before,.md-typeset .tkb-timeline::after{content:"";position:absolute;left:.3rem;top:.5rem;bottom:.5rem;width:2px;background:var(--tk-line)}
+.md-typeset .tkb-timeline::after{background:var(--tk-rust);transform:scaleY(var(--tkb-progress));transform-origin:top}
+.md-typeset .tkb-timeline li{position:relative;margin:0;padding:0 0 2.6rem}
+.md-typeset .tkb-timeline li:last-child{padding-bottom:0}
+.md-typeset .tkb-timeline li::before{content:"";position:absolute;z-index:1;left:-2.05rem;top:.4rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--tk-rust);box-shadow:0 0 0 .25rem var(--tk-cream);transition:background-color .3s}
+.md-typeset .tkb-timeline.is-animated li:not(.is-reached)::before{background:var(--md-default-fg-color--lighter)}
+.md-typeset .tkb-timeline p{max-width:58ch;margin:0}
+.md-typeset .tkb-timeline__date{color:var(--tk-rust);font-weight:700}
+.md-typeset .tkb-timeline .tkb-timeline__event{margin:.15rem 0 .35rem;font-family:"Fraunces",Georgia,serif;font-size:1.45rem;line-height:1.25}
+.md-typeset .tkb-timeline__event a{color:var(--tk-ink)}
